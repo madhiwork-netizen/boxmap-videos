@@ -1,0 +1,702 @@
+{
+ "generation_id": "fXmSo58gSMiMQaPHFExY",
+ "text": "[Saudi Najdi accent, natural, slightly fast pace, bold, intriguing] جَرْد نهاية السنة كَشَف خسارة ما كانت في الحِسْبة.\n[Saudi Najdi accent, natural, slightly fast pace] تفتح الصُّفوف اللي تحت في المستودع.\n[Saudi Najdi accent, natural, slightly fast pace] وتلقى الكراتين منهارة من ثِقْل اللي فوقها.\n[Saudi Najdi accent, natural, slightly fast pace] والبضاعة اللي داخلها مكسورة أو مْشَوَّهة.\n[Saudi Najdi accent, natural, slightly fast pace] يعني رأس مال كامل انْشَطَب من الدَّفاتِر.\n[Saudi Najdi accent, natural, slightly fast pace, confident, upbeat, fluid and connected as one continuous phrase] خل مخزونك يِنْرَص في كراتين بُكْسماب اللي تِتْحَمَّل أكثر من ثمانين كيلو.\n[Saudi Najdi accent, natural, slightly fast pace, warm, confident] ويطلع جَرْد السنة الجاية بدون مفاجآت.",
+ "model_id": "eleven_scribe_v1",
+ "words": [
+  {
+   "text": "[Saudi",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.084
+  },
+  {
+   "text": "Najdi",
+   "type": "word",
+   "start": 0.087,
+   "end": 0.095
+  },
+  {
+   "text": "accent,",
+   "type": "word",
+   "start": 0.098,
+   "end": 0.106
+  },
+  {
+   "text": "natural,",
+   "type": "word",
+   "start": 0.108,
+   "end": 0.117
+  },
+  {
+   "text": "slightly",
+   "type": "word",
+   "start": 0.12,
+   "end": 0.129
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 0.131,
+   "end": 0.135
+  },
+  {
+   "text": "pace,",
+   "type": "word",
+   "start": 0.137,
+   "end": 0.143
+  },
+  {
+   "text": "bold,",
+   "type": "word",
+   "start": 0.146,
+   "end": 0.153
+  },
+  {
+   "text": "intriguing]",
+   "type": "word",
+   "start": 0.155,
+   "end": 0.167
+  },
+  {
+   "text": "جَرْد",
+   "type": "word",
+   "start": 0.17,
+   "end": 0.41
+  },
+  {
+   "text": "نهاية",
+   "type": "word",
+   "start": 0.49,
+   "end": 0.81
+  },
+  {
+   "text": "السنة",
+   "type": "word",
+   "start": 0.89,
+   "end": 1.37
+  },
+  {
+   "text": "كَشَف",
+   "type": "word",
+   "start": 1.45,
+   "end": 1.69
+  },
+  {
+   "text": "خسارة",
+   "type": "word",
+   "start": 1.77,
+   "end": 2.25
+  },
+  {
+   "text": "ما",
+   "type": "word",
+   "start": 2.33,
+   "end": 2.41
+  },
+  {
+   "text": "كانت",
+   "type": "word",
+   "start": 2.49,
+   "end": 2.73
+  },
+  {
+   "text": "في",
+   "type": "word",
+   "start": 2.81,
+   "end": 2.837
+  },
+  {
+   "text": "الحِسْبة.",
+   "type": "word",
+   "start": 2.863,
+   "end": 3.49
+  },
+  {
+   "text": "[Saudi",
+   "type": "word",
+   "start": 3.69,
+   "end": 3.705
+  },
+  {
+   "text": "Najdi",
+   "type": "word",
+   "start": 3.712,
+   "end": 3.734
+  },
+  {
+   "text": "accent,",
+   "type": "word",
+   "start": 3.741,
+   "end": 3.755
+  },
+  {
+   "text": "natural,",
+   "type": "word",
+   "start": 3.763,
+   "end": 3.777
+  },
+  {
+   "text": "slightly",
+   "type": "word",
+   "start": 3.785,
+   "end": 3.799
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 3.806,
+   "end": 3.814
+  },
+  {
+   "text": "pace]",
+   "type": "word",
+   "start": 3.821,
+   "end": 3.835
+  },
+  {
+   "text": "تفتح",
+   "type": "word",
+   "start": 3.843,
+   "end": 4.01
+  },
+  {
+   "text": "الصُّفوف",
+   "type": "word",
+   "start": 4.09,
+   "end": 4.49
+  },
+  {
+   "text": "اللي",
+   "type": "word",
+   "start": 4.543,
+   "end": 4.65
+  },
+  {
+   "text": "تحت",
+   "type": "word",
+   "start": 4.73,
+   "end": 4.89
+  },
+  {
+   "text": "في",
+   "type": "word",
+   "start": 4.93,
+   "end": 4.97
+  },
+  {
+   "text": "المستودع.",
+   "type": "word",
+   "start": 5.05,
+   "end": 5.69
+  },
+  {
+   "text": "[Saudi",
+   "type": "word",
+   "start": 5.85,
+   "end": 5.858
+  },
+  {
+   "text": "Najdi",
+   "type": "word",
+   "start": 5.861,
+   "end": 5.873
+  },
+  {
+   "text": "accent,",
+   "type": "word",
+   "start": 5.876,
+   "end": 5.885
+  },
+  {
+   "text": "natural,",
+   "type": "word",
+   "start": 5.889,
+   "end": 5.9
+  },
+  {
+   "text": "slightly",
+   "type": "word",
+   "start": 5.904,
+   "end": 5.913
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 5.916,
+   "end": 5.92
+  },
+  {
+   "text": "pace]",
+   "type": "word",
+   "start": 5.924,
+   "end": 5.932
+  },
+  {
+   "text": "وتلقى",
+   "type": "word",
+   "start": 5.936,
+   "end": 6.309
+  },
+  {
+   "text": "الكراتين",
+   "type": "word",
+   "start": 6.363,
+   "end": 6.816
+  },
+  {
+   "text": "منهارة",
+   "type": "word",
+   "start": 6.896,
+   "end": 7.456
+  },
+  {
+   "text": "من",
+   "type": "word",
+   "start": 7.536,
+   "end": 7.616
+  },
+  {
+   "text": "ثِقْل",
+   "type": "word",
+   "start": 7.656,
+   "end": 7.856
+  },
+  {
+   "text": "اللي",
+   "type": "word",
+   "start": 7.896,
+   "end": 8.016
+  },
+  {
+   "text": "فوقها.",
+   "type": "word",
+   "start": 8.096,
+   "end": 8.739
+  },
+  {
+   "text": "[Saudi",
+   "type": "word",
+   "start": 8.743,
+   "end": 8.75
+  },
+  {
+   "text": "Najdi",
+   "type": "word",
+   "start": 8.753,
+   "end": 8.764
+  },
+  {
+   "text": "accent,",
+   "type": "word",
+   "start": 8.767,
+   "end": 8.776
+  },
+  {
+   "text": "natural,",
+   "type": "word",
+   "start": 8.779,
+   "end": 8.789
+  },
+  {
+   "text": "slightly",
+   "type": "word",
+   "start": 8.792,
+   "end": 8.801
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 8.803,
+   "end": 8.807
+  },
+  {
+   "text": "pace]",
+   "type": "word",
+   "start": 8.81,
+   "end": 8.818
+  },
+  {
+   "text": "والبضاعة",
+   "type": "word",
+   "start": 8.821,
+   "end": 9.221
+  },
+  {
+   "text": "اللي",
+   "type": "word",
+   "start": 9.261,
+   "end": 9.381
+  },
+  {
+   "text": "داخلها",
+   "type": "word",
+   "start": 9.581,
+   "end": 9.861
+  },
+  {
+   "text": "مكسورة",
+   "type": "word",
+   "start": 10.021,
+   "end": 10.581
+  },
+  {
+   "text": "أو",
+   "type": "word",
+   "start": 10.661,
+   "end": 10.741
+  },
+  {
+   "text": "مْشَوَّهة.",
+   "type": "word",
+   "start": 10.821,
+   "end": 11.461
+  },
+  {
+   "text": "[Saudi",
+   "type": "word",
+   "start": 11.621,
+   "end": 11.629
+  },
+  {
+   "text": "Najdi",
+   "type": "word",
+   "start": 11.632,
+   "end": 11.644
+  },
+  {
+   "text": "accent,",
+   "type": "word",
+   "start": 11.647,
+   "end": 11.656
+  },
+  {
+   "text": "natural,",
+   "type": "word",
+   "start": 11.66,
+   "end": 11.671
+  },
+  {
+   "text": "slightly",
+   "type": "word",
+   "start": 11.675,
+   "end": 11.684
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 11.687,
+   "end": 11.691
+  },
+  {
+   "text": "pace]",
+   "type": "word",
+   "start": 11.695,
+   "end": 11.703
+  },
+  {
+   "text": "يعني",
+   "type": "word",
+   "start": 11.707,
+   "end": 11.947
+  },
+  {
+   "text": "رأس",
+   "type": "word",
+   "start": 12.027,
+   "end": 12.267
+  },
+  {
+   "text": "مال",
+   "type": "word",
+   "start": 12.347,
+   "end": 12.667
+  },
+  {
+   "text": "كامل",
+   "type": "word",
+   "start": 12.747,
+   "end": 13.067
+  },
+  {
+   "text": "انْشَطَب",
+   "type": "word",
+   "start": 13.147,
+   "end": 13.547
+  },
+  {
+   "text": "من",
+   "type": "word",
+   "start": 13.587,
+   "end": 13.627
+  },
+  {
+   "text": "الدَّفاتِر.",
+   "type": "word",
+   "start": 13.667,
+   "end": 14.467
+  },
+  {
+   "text": "[Saudi",
+   "type": "word",
+   "start": 14.667,
+   "end": 14.673
+  },
+  {
+   "text": "Najdi",
+   "type": "word",
+   "start": 14.674,
+   "end": 14.68
+  },
+  {
+   "text": "accent,",
+   "type": "word",
+   "start": 14.681,
+   "end": 14.688
+  },
+  {
+   "text": "natural,",
+   "type": "word",
+   "start": 14.689,
+   "end": 14.697
+  },
+  {
+   "text": "slightly",
+   "type": "word",
+   "start": 14.699,
+   "end": 14.707
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 14.708,
+   "end": 14.712
+  },
+  {
+   "text": "pace,",
+   "type": "word",
+   "start": 14.713,
+   "end": 14.718
+  },
+  {
+   "text": "confident,",
+   "type": "word",
+   "start": 14.72,
+   "end": 14.731
+  },
+  {
+   "text": "upbeat,",
+   "type": "word",
+   "start": 14.732,
+   "end": 14.739
+  },
+  {
+   "text": "fluid",
+   "type": "word",
+   "start": 14.74,
+   "end": 14.745
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 14.746,
+   "end": 14.749
+  },
+  {
+   "text": "connected",
+   "type": "word",
+   "start": 14.75,
+   "end": 14.759
+  },
+  {
+   "text": "as",
+   "type": "word",
+   "start": 14.76,
+   "end": 14.762
+  },
+  {
+   "text": "one",
+   "type": "word",
+   "start": 14.763,
+   "end": 14.766
+  },
+  {
+   "text": "continuous",
+   "type": "word",
+   "start": 14.767,
+   "end": 14.777
+  },
+  {
+   "text": "phrase]",
+   "type": "word",
+   "start": 14.778,
+   "end": 14.785
+  },
+  {
+   "text": "خل",
+   "type": "word",
+   "start": 14.787,
+   "end": 14.947
+  },
+  {
+   "text": "مخزونك",
+   "type": "word",
+   "start": 15.067,
+   "end": 15.507
+  },
+  {
+   "text": "يِنْرَص",
+   "type": "word",
+   "start": 15.547,
+   "end": 15.907
+  },
+  {
+   "text": "في",
+   "type": "word",
+   "start": 15.987,
+   "end": 16.067
+  },
+  {
+   "text": "كراتين",
+   "type": "word",
+   "start": 16.147,
+   "end": 16.547
+  },
+  {
+   "text": "بُكْسماب",
+   "type": "word",
+   "start": 16.574,
+   "end": 17.107
+  },
+  {
+   "text": "اللي",
+   "type": "word",
+   "start": 17.187,
+   "end": 17.347
+  },
+  {
+   "text": "تِتْحَمَّل",
+   "type": "word",
+   "start": 17.4,
+   "end": 17.987
+  },
+  {
+   "text": "أكثر",
+   "type": "word",
+   "start": 18.067,
+   "end": 18.307
+  },
+  {
+   "text": "من",
+   "type": "word",
+   "start": 18.387,
+   "end": 18.467
+  },
+  {
+   "text": "ثمانين",
+   "type": "word",
+   "start": 18.547,
+   "end": 18.867
+  },
+  {
+   "text": "كيلو.",
+   "type": "word",
+   "start": 18.947,
+   "end": 19.51
+  },
+  {
+   "text": "[Saudi",
+   "type": "word",
+   "start": 19.512,
+   "end": 19.519
+  },
+  {
+   "text": "Najdi",
+   "type": "word",
+   "start": 19.521,
+   "end": 19.529
+  },
+  {
+   "text": "accent,",
+   "type": "word",
+   "start": 19.531,
+   "end": 19.539
+  },
+  {
+   "text": "natural,",
+   "type": "word",
+   "start": 19.541,
+   "end": 19.55
+  },
+  {
+   "text": "slightly",
+   "type": "word",
+   "start": 19.553,
+   "end": 19.561
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 19.563,
+   "end": 19.567
+  },
+  {
+   "text": "pace,",
+   "type": "word",
+   "start": 19.569,
+   "end": 19.576
+  },
+  {
+   "text": "warm,",
+   "type": "word",
+   "start": 19.578,
+   "end": 19.585
+  },
+  {
+   "text": "confident]",
+   "type": "word",
+   "start": 19.587,
+   "end": 19.598
+  },
+  {
+   "text": "ويطلع",
+   "type": "word",
+   "start": 19.601,
+   "end": 20.001
+  },
+  {
+   "text": "جَرْد",
+   "type": "word",
+   "start": 20.041,
+   "end": 20.241
+  },
+  {
+   "text": "السنة",
+   "type": "word",
+   "start": 20.321,
+   "end": 20.561
+  },
+  {
+   "text": "الجاية",
+   "type": "word",
+   "start": 20.641,
+   "end": 21.201
+  },
+  {
+   "text": "بدون",
+   "type": "word",
+   "start": 21.281,
+   "end": 21.521
+  },
+  {
+   "text": "مفاجآت.",
+   "type": "word",
+   "start": 21.641,
+   "end": 22.481
+  }
+ ],
+ "spoken_duration_secs": 22.48,
+ "source": {
+  "kind": "audio",
+  "url": "https://elevenlabsusercontent.com/database/workspace/5cb11902cd99420094bc11172b651e82/content_generation/iMVUduqQNV03cAjPw8sX/O8AAyUqVSYOB67vzlNjg/content.mp3"
+ }
+}
