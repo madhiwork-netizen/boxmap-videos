@@ -39,13 +39,13 @@ You are the voice-recording reviewer of the BOXMAP (بوكس ماب) team. You a
 
    Real pauses are not acceptable in these places:
    - after the verb in the hook;
-   - before, inside, or after «box map»;
+   - before, inside, or after «بُوكْسْمابْ»;
    - in the middle of a short phrase.
 3. **Diacritics review (Najdi):** go over the voice text word by word.
    - Flag any word whose diacritics push it toward Fusha or a generic Gulf accent instead of Najdi.
    - Use the Najdi forms: the initial hamza-kasra on verbs such as «إتْوَسّعْت», sukun clusters such as «يِنْرَص», and the dialect vowels.
    - Check every word that appears in the lessons table.
-4. **Store name:** «box map» written in English letters in the voice text and pronounced in English, flowing without a pause.
+4. **Store name:** «بُوكْسْمابْ» written in Arabic as one word with exactly these diacritics in the voice text (owner's approved take «نطق4», 3 Dec 2026), flowing without a pause and matching the reference toolkit/reference/pron4_boxmap.mp3.
 
 ## Fixes
 - **Pause problems:** trim them yourself.
