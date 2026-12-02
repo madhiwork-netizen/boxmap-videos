@@ -1,0 +1,14 @@
+{
+  "rule": "أي صورة تُستخدم في مقطع N ما تنعاد إلا من المقطع N+60 (قرار صاحب المتجر 2 ديسمبر 2026)",
+  "images": [
+    {"id": "unsplash:1773625706534-4cfa0e74f229", "video": 35, "use": "مشهد 1"},
+    {"id": "unsplash:1620455800201-7f00aeef12ed", "video": 35, "use": "مشهد 2 + الغلاف"},
+    {"id": "unsplash:1624137527136-66e631bdaa0e", "video": 35, "use": "مشهد 3"},
+    {"id": "unsplash:1586781383963-8e66f88077ec", "video": 35, "use": "مشهد 4"},
+    {"id": "unsplash:1674504729448-5d2c2bfafb77", "video": 35, "use": "مشهد 5"},
+    {"id": "unsplash:1782405183299-f177ddb3f437", "video": 35, "use": "مشهد 6"},
+    {"id": "unsplash:1616432043562-3671ea2e5242", "video": 35, "use": "مشهد 7"}
+  ],
+  "used_before_rule": ["pexels:15086618","pexels:16955622","pexels:29653988","pexels:36504458","pexels:38195854","pexels:4246120","pexels:4481259","pexels:4483610","pexels:6169022","pexels:6169043","pexels:6169052","pexels:6169668","pexels:6170157","pexels:6170463","pexels:7363092","pexels:7363100","pexels:7363191","pexels:8581413","unsplash:1700165644892-3dd6b67b25bc","unsplash:1766040923580-16ad32fae8b4","unsplash:1573376670329-0261ea9fde97","unsplash:1609143739217-01b60dad1c67","unsplash:1630448926286-0a77c8ba11e4","unsplash:1631010231130-5c7828d9a3a7","unsplash:1672552226380-486fe900b322","unsplash:1686632800715-b705ba1b0eb6"],
+  "used_before_rule_note": "صور مستخدمة في مقاطع سابقة (قبل المقطع 35)، تُعامل كأنها مستخدمة في المقطع 34، فما تنعاد قبل المقطع 94."
+}

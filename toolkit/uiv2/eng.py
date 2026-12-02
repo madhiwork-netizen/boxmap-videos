@@ -39,7 +39,15 @@ STRIP = dict.fromkeys(map(ord, 'ًٌٍَُِّْ'), None)
 CLEAN = [w['text'].translate(STRIP).replace('بكس', 'بوكس').replace('،', '').replace('.', '').replace('!', '').replace('؟', '') for w in WORDS]
 DISP = [w['text'].translate(STRIP).replace('بكس', 'بوكس').replace('،', '').replace('.', '').replace(':', '') for w in WORDS]
 # «بُكْسماب» تنقرأ كلمة وحدة في الصوت، وتطلع كلمتين على الشاشة
+# «box map» بالإنجليزي في الصوت (قرار 2 ديسمبر 7:41 م) تطلع «بوكس ماب» على الشاشة
 for _i, _c in enumerate(CLEAN):
+    _l = _c.lower()
+    if _l.startswith('boxmap'):
+        CLEAN[_i] = 'بوكسماب'; DISP[_i] = re.sub('(?i)boxmap', 'بوكس ماب', DISP[_i]); continue
+    if _l.startswith('box'):
+        CLEAN[_i] = 'بوكس'; DISP[_i] = re.sub('(?i)box', 'بوكس', DISP[_i]); continue
+    if _l.startswith('map') and _i and CLEAN[_i - 1] == 'بوكس':
+        CLEAN[_i] = 'ماب'; DISP[_i] = re.sub('(?i)map', 'ماب', DISP[_i]); continue
     if _c.startswith('بوكسماب') or _c.startswith('بكسماب'):
         CLEAN[_i] = 'بوكسماب'; DISP[_i] = DISP[_i].replace('بوكسماب', 'بوكس ماب').replace('بكسماب', 'بوكس ماب')
 VO_END = WORDS[-1]['e']; TOTAL = VO_END + 0.4 + 3.4
