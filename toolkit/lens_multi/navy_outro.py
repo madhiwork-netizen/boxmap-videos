@@ -16,7 +16,7 @@ def navy_outro(OUT, font='/home/claude/hf/bm35m/assets/fonts/somar.otf'):
 #nvt>span{{position:relative;display:inline-block;z-index:2;}}
 #nvm{{position:absolute;z-index:1;top:{-0.13*hh+hh/2:.0f}px;height:{0.66*hh:.0f}px;width:{tot+60:.0f}px;left:50%;margin-left:{-(tot+60)/2-4:.0f}px;clip-path:inset(0 0 0 100%);}}
 #nvm svg{{width:100%;height:100%;display:block;}}
-#nh{{color:{LAV};margin-left:10px;opacity:0;}} #na{{clip-path:inset(0 0 0 100%);}}
+#nh{{color:{LAV};margin-left:10px;opacity:0;}} #na{{clip-path:inset(-90px 0 -60px 100%);}}
 #nu{{width:{us}px;height:{hh:.0f}px;}} #nu i{{position:absolute;right:8px;width:{us-16}px;top:{hh/2+50:.0f}px;height:13px;border-radius:6px;background:{LAV};transform:scaleX(0);transform-origin:100% 50%;}}
 #nb{{opacity:0;}}
 #nsite{{position:absolute;left:{x0:.0f}px;top:{Y-40}px;height:80px;line-height:80px;direction:ltr;font-family:'Somar';font-size:54px;color:#fff;white-space:nowrap;z-index:51;}}
@@ -25,7 +25,7 @@ def navy_outro(OUT, font='/home/claude/hf/bm35m/assets/fonts/somar.otf'):
 #nund{{position:absolute;left:{x0:.0f}px;top:{Y+45}px;width:{full:.0f}px;height:6px;background:{P};transform:scaleX(0);transform-origin:0 50%;z-index:51;}}'''
     J = [f'tl.to("#nav",{{scaleY:1,duration:.4,ease:"power1.inOut"}},{OUT-0.05:.3f});',
          f'tl.fromTo("#nh",{{rotation:120,scale:.3,opacity:0}},{{rotation:0,scale:1,opacity:1,duration:.38,ease:"back.out(1.7)"}},{T0:.3f});',
-         f'tl.fromTo("#na",{{clipPath:"inset(0 0 0 100%)",y:26}},{{clipPath:"inset(0 0 0 0%)",y:0,duration:.45,ease:"power3.out"}},{T0+0.22:.3f});',
+         f'tl.fromTo("#na",{{clipPath:"inset(-90px 0 -60px 100%)",y:26}},{{clipPath:"inset(-90px 0 -60px 0%)",y:0,duration:.45,ease:"power3.out"}},{T0+0.22:.3f});',
          f'tl.to("#nu i",{{scaleX:1,duration:.18,ease:"power3.out"}},{T0+0.55:.3f});',
          f'tl.fromTo("#nb",{{scale:.55,opacity:0}},{{scale:1,opacity:1,duration:.3,ease:"back.out(1.7)"}},{T0+0.66:.3f});',
          f'tl.to("#nvm",{{clipPath:"inset(0 0 0 0%)",duration:.45,ease:"power3.out"}},{T0+0.85:.3f});',
