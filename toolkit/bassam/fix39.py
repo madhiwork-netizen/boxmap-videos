@@ -9,8 +9,8 @@ W, H, FPS = 1080, 1920, 30
 NAVY = np.array([0x1F, 0x15, 0x46], np.uint8)
 BGP = np.array([155, 133, 246], np.float32)
 
-O = 26.69          # بداية الختامية (نهاية الصوت + 0.35)
-FREEZE = 25.95     # تثبيت لقطة الفان لين بداية الختامية
+O = 26.0           # بداية الختامية: اللوحة تطلع فوق الفان وهو يتحرك
+SLOW0 = 750        # من هنا لقطة الفان مبطّأة (van_slow.mp4) لين تغطيها اللوحة
 S35_OUT = 24.06    # بداية ختامية 35
 S35_END = 27.6667
 TOTAL = O + (S35_END - S35_OUT)
@@ -123,23 +123,20 @@ enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_f
                         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-pix_fmt', 'yuv420p', OUTV], stdin=subprocess.PIPE)
 NTOT = int(round(TOTAL * FPS))
 src = reader(SRC); s35 = reader(S35, S35_OUT + 0.45)
-frozen = None; last = None
+slow = list(reader('/home/claude/dl/van_slow.mp4'))
+last35 = None
 for n in range(NTOT):
     t = n / FPS
-    if t < O:
+    if n < SLOW0:
         f = next(src)
-        if t >= FREEZE:
-            if frozen is None: frozen = last.copy() if last is not None else f.copy()
-            f = frozen.copy()
-        else:
-            if 489 <= n <= 546: f = fix_stack(f)
-            elif 560 <= n <= 595: f = fix_box(f, t)
-            elif 596 <= n <= 613: f = fix_serif(f, t)
-            last = f
-    elif t - O < 0.45:
-        f = frozen.copy()
-        hh = int(H * ease((t - O - 0.05) / 0.4))
-        if hh > 0: f[H - hh:] = NAVY
+        if 489 <= n <= 546: f = fix_stack(f)
+        elif 560 <= n <= 595: f = fix_box(f, t)
+        elif 596 <= n <= 613: f = fix_serif(f, t)
+    elif t < O + 0.45:
+        f = slow[min(n - SLOW0, len(slow) - 1)].copy()
+        if t >= O:
+            hh = int(H * ease((t - O - 0.05) / 0.4))
+            if hh > 0: f[H - hh:] = NAVY
     else:
         try: f = next(s35)
         except StopIteration: f = last35
