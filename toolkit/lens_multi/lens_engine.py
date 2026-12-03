@@ -223,12 +223,13 @@ for t in (LS[1], LS[SOL]):
 
 # ---------- الختامية: دائرة ترسم + الشعار ----------
 OUTRO = '''<div id="outro"><svg viewBox="0 0 1080 1920"><circle id="oc" cx="540" cy="900" r="390"/><circle id="od" cx="540" cy="510" r="11"/></svg>
-<img id="olog" src="assets/img/logo.png" alt=""><div id="otag">كراتين شحن تتحمّل الطريق</div><div id="ohash">#غلّفها_صح</div></div>'''
+<img id="olog" src="assets/img/logo.png" alt=""><div id="otag" dir="ltr"><span class="oc">w</span><span class="oc">w</span><span class="oc">w</span><span class="oc">.</span><span class="oc">b</span><span class="oc">o</span><span class="oc">x</span><span class="oc">m</span><span class="oc">a</span><span class="oc">p</span><span class="oc">.</span><span class="oc">s</span><span class="oc">a</span></div><div id="ohash">#غلّفها_صح</div></div>'''
 tl(f'tl.set("#outro",{{opacity:1}},{OUT:.3f});')
 tl(f'tl.fromTo("#oc",{{strokeDashoffset:2451}},{{strokeDashoffset:0,duration:1.1,ease:"power2.inOut"}},{OUT:.3f});')
 tl(f'tl.fromTo("#od",{{rotation:0,svgOrigin:"540 900",opacity:0}},{{rotation:-360,svgOrigin:"540 900",opacity:1,duration:1.1,ease:"power2.inOut"}},{OUT:.3f});')
 tl(f'tl.fromTo("#olog",{{scale:.6,opacity:0,filter:"blur(12px)"}},{{scale:1,opacity:1,filter:"blur(0px)",duration:.6,ease:"power3.out"}},{OUT+0.45:.3f});')
 tl(f'tl.fromTo("#otag",{{y:30,opacity:0}},{{y:0,opacity:1,duration:.4,ease:"power3.out"}},{OUT+0.85:.3f});')
+tl(f'tl.fromTo("#otag .oc",{{opacity:0,y:18,scale:.92,filter:"blur(8px)"}},{{opacity:1,y:0,scale:1,filter:"blur(0px)",duration:.5,ease:"power3.out",stagger:.04}},{OUT+0.85:.3f});')
 tl(f'tl.fromTo("#ohash",{{scale:.5,opacity:0}},{{scale:1,opacity:1,duration:.4,ease:"back.out(2)"}},{OUT+1.15:.3f});')
 
 # ---------- HUD الكاميرا ----------

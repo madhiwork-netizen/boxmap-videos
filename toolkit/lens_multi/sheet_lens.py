@@ -3,11 +3,22 @@ import sys, json, subprocess
 from PIL import Image, ImageDraw, ImageFont
 n = sys.argv[1]
 mp4 = f'/home/claude/uiv2/final3/BOXMAP_v2_s{n}_lens.mp4'
-d = json.load(open(f'/home/claude/hf/bm{n}m/timing.json')); LS = d['LS']
+tp = f'/home/claude/hf/bm{n}m/timing.json'
+if n == '35':
+    import re as _re
+    # 35 بمولّده الأصلي: نحسب أوقات السطور من index.html
+    h = open('/home/claude/hf/bm35m/index.html').read()
+    LS35 = [float(x) for x in _re.findall(r'tl.set\("#t\d+",\{opacity:1\},([\d.]+)\)', h)]
+    OUT35 = float(_re.search(r'tl.set\("#outro",\{opacity:1\},([\d.]+)\)', h).group(1))
+    LS = [x + 0.2 for x in LS35] + [OUT35]
+    txt = [' '.join(_re.sub('<[^>]+>', ' ', m).split()) for m in _re.findall(r'<div class="ttl" id="t\d+">(.*?)</div></div>', h)]
+    d = {'LS': LS, 'OUT': OUT35, 'lines': [t.split() for t in txt]}
+else:
+    d = json.load(open(tp)); LS = d['LS']
 F = lambda s: ImageFont.truetype('/home/claude/hf/bm35m/assets/fonts/somar.otf', s)
 TW, TH, LH = 405, 720, 150
-tiles = [('الغلاف', 0.05)] + [(' '.join(d['lines'][k]), round(LS[k] + 0.5 * (LS[k + 1] - LS[k]), 2)) for k in range(len(LS) - 1)]
-cols = 4; rows = (len(tiles) + cols - 1) // cols
+tiles = [('الغلاف', 0.05)] + [(' '.join(d['lines'][k]), round(LS[k] + 0.5 * (LS[k + 1] - LS[k]), 2)) for k in range(len(LS) - 1)] + [('الختامية · www.boxmap.sa', round(d['OUT'] + 2.6, 2))]
+cols = 5; rows = (len(tiles) + cols - 1) // cols
 S = Image.new('RGB', (cols * (TW + 20) + 20, 110 + rows * (TH + LH + 20)), (246, 243, 252)); dr = ImageDraw.Draw(S)
 dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4], capture_output=True, text=True).stdout)
 dr.text((S.width - 30, 55), f'BOXMAP S{n} · عدسة الكاميرا · المدة {dur:.2f} ث', font=F(40), fill=(28, 24, 43), anchor='rm', direction='rtl')
@@ -17,7 +28,7 @@ for j, (txt, t) in enumerate(tiles):
     x = 20 + (j % cols) * (TW + 20); y = 110 + (j // cols) * (TH + LH + 20)
     S.paste(im, (x, y))
     lab = f'{t:.2f} ث' if j else f'{t:.2f} ث · الغلاف'
-    dr.text((x + TW - 8, y + TH + 28), (f'سطر {j} · ' if j else '') + lab, font=F(30), fill=(133, 108, 244), anchor='rm', direction='rtl')
+    dr.text((x + TW - 8, y + TH + 28), (f'سطر {j} · ' if 0 < j < len(tiles) - 1 else '') + lab, font=F(30), fill=(133, 108, 244), anchor='rm', direction='rtl')
     # لف النص لسطرين
     words = txt.split(); lines = ['']
     for w in words:
