@@ -13,7 +13,7 @@
 |---|---|
 | الأساسي | `[Saudi Najdi accent, natural, slightly fast pace]` |
 | الهوك (السطر الأول) | `[Saudi Najdi accent, natural, slightly fast pace, bold, intriguing]` |
-| سطر بوكس ماب | `[Saudi Najdi accent, natural, slightly fast pace, confident, upbeat, fluid and connected as one continuous phrase]` |
+| سطر بوكس ماب | `[Saudi Najdi accent, confident, upbeat]` (قصير: التوجيه الطويل انقرأ بصوت عالي في 41، 3 ديسمبر) |
 | السطر الأخير | `[Saudi Najdi accent, natural, slightly fast pace, warm, confident]` |
 
 وكل سطر ينتهي بنقطة في نص الصوت فقط (الشاشة بدون نقاط).
