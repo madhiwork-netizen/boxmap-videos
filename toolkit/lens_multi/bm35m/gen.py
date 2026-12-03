@@ -24,9 +24,9 @@ LINES = [
     (7, 11, 9, [11], '02 · PROBLEM'),
     (12, 18, 14, [18], '02 · PROBLEM'),
     (19, 23, 22, [23], '02 · PROBLEM'),
-    (24, 29, 26, [28, 29], '02 · PROBLEM'),
-    (30, 40, 35, [33, 39, 40], '03 · SOLUTION'),
-    (41, 47, 44, [44, 45], '03 · SOLUTION'),
+    (24, 29, 26, [28], '02 · PROBLEM'),
+    (30, 40, 35, [33], '03 · SOLUTION'),
+    (41, 47, 44, [44], '03 · SOLUTION'),
 ]
 # قاعدة: ممنوع خلفية بنفسجية على كلمتين ورا بعض
 LINES = [(a, b, big, [i for i in keys if (i - 1) not in keys], sec) for a, b, big, keys, sec in LINES]
@@ -133,16 +133,11 @@ for t in (LS[1], LS[5]):
     tl(f'tl.fromTo("#arcp",{{strokeDashoffset:1500,opacity:1}},{{strokeDashoffset:0,duration:.7,ease:"power2.inOut"}},{t-0.45:.3f});')
     tl(f'tl.to("#arcp",{{opacity:0,duration:.3}},{t+0.35:.3f});')
 
-# ---------- الختامية: دائرة ترسم + الشعار ----------
-H.append('''<div id="outro"><svg viewBox="0 0 1080 1920"><circle id="oc" cx="540" cy="900" r="390"/><circle id="od" cx="540" cy="510" r="11"/></svg>
-<img id="olog" src="assets/img/logo.png" alt=""><div id="otag" dir="ltr"><span class="oc">w</span><span class="oc">w</span><span class="oc">w</span><span class="oc">.</span><span class="oc">b</span><span class="oc">o</span><span class="oc">x</span><span class="oc">m</span><span class="oc">a</span><span class="oc">p</span><span class="oc">.</span><span class="oc">s</span><span class="oc">a</span></div><div id="ohash">#غلّفها_صح</div></div>''')
-tl(f'tl.set("#outro",{{opacity:1}},{OUT:.3f});')
-tl(f'tl.fromTo("#oc",{{strokeDashoffset:2451}},{{strokeDashoffset:0,duration:1.1,ease:"power2.inOut"}},{OUT:.3f});')
-tl(f'tl.fromTo("#od",{{rotation:0,svgOrigin:"540 900",opacity:0}},{{rotation:-360,svgOrigin:"540 900",opacity:1,duration:1.1,ease:"power2.inOut"}},{OUT:.3f});')
-tl(f'tl.fromTo("#olog",{{scale:.6,opacity:0,filter:"blur(12px)"}},{{scale:1,opacity:1,filter:"blur(0px)",duration:.6,ease:"power3.out"}},{OUT+0.45:.3f});')
-tl(f'tl.fromTo("#otag",{{y:30,opacity:0}},{{y:0,opacity:1,duration:.4,ease:"power3.out"}},{OUT+0.85:.3f});')
-tl(f'tl.fromTo("#otag .oc",{{opacity:0,y:18,scale:.92,filter:"blur(8px)"}},{{opacity:1,y:0,scale:1,filter:"blur(0px)",duration:.5,ease:"power3.out",stagger:.04}},{OUT+0.85:.3f});')
-tl(f'tl.fromTo("#ohash",{{scale:.5,opacity:0}},{{scale:1,opacity:1,duration:.4,ease:"back.out(2)"}},{OUT+1.15:.3f});')
+# ---------- الختامية الكحلية (نفس قالب UI) ----------
+import sys as _s; _s.path.insert(0, '/home/claude/hf')
+from navy_outro import navy_outro
+_OH, NCSS, NJ, NEND = navy_outro(OUT)
+H.append(_OH); J.extend(NJ)
 
 # ---------- HUD الكاميرا ----------
 secs = []
@@ -167,11 +162,11 @@ AU = [f'<audio id="vo" class="clip" src="assets/audio/vo.mp3" data-start="{OFF}"
 n = 0
 for k in range(7):
     AU.append(f'<audio id="fx{n}" class="clip" src="assets/audio/{"whoosh.wav" if k%2 else "whoosh2.wav"}" data-start="{max(LS[k]-0.34,OFF):.3f}" data-duration="0.6" data-track-index="{11+n%3}" data-volume="0.32"></audio>'); n += 1
-for i in [6, 11, 18, 23, 28, 33, 39, 44]:
+for i in [6, 11, 18, 23, 28, 33, 44]:
     AU.append(f'<audio id="fx{n}" class="clip" src="assets/audio/click.mp3" data-start="{sp[i][1]:.3f}" data-duration="0.4" data-track-index="{14+n%2}" data-volume="0.35"></audio>'); n += 1
 AU.append(f'<audio id="fx{n}" class="clip" src="assets/audio/whoosh2.wav" data-start="{OUT:.3f}" data-duration="0.6" data-track-index="16" data-volume="0.45"></audio>')
 
-CSS = open('/home/claude/hf/bm35m/style.css').read()
+CSS = open('/home/claude/hf/bm35m/style.css').read() + NCSS
 html = f'''<!doctype html>
 <html lang="ar">
 <head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
