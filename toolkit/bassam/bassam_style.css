@@ -1,0 +1,48 @@
+@font-face{font-family:'Somar';src:url('assets/fonts/somar.otf');font-weight:600;}
+@font-face{font-family:'SomarR';src:url('assets/fonts/somar-r.otf');font-weight:400;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#ECE7FB;}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Somar';direction:rtl;color:#1F1546;}
+#base{position:absolute;inset:0;background:#ECE7FB;}
+.bg{position:absolute;inset:0;opacity:0;}
+.bg.grid{background-image:linear-gradient(rgba(255,255,255,.16) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.16) 2px,transparent 2px);background-size:120px 120px;}
+#root .bg.grid[style*="ECE7FB"]{background-image:linear-gradient(rgba(133,108,244,.08) 2px,transparent 2px),linear-gradient(90deg,rgba(133,108,244,.08) 2px,transparent 2px);}
+
+/* الوسائط */
+.md{position:absolute;overflow:hidden;opacity:0;}
+.mdi{position:absolute;inset:0;}
+.mdi img,.mdi video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.md.halftone{--r:0px;-webkit-mask-image:radial-gradient(circle,#000 var(--r),transparent calc(var(--r) + .6px));-webkit-mask-size:20px 20px;mask-image:radial-gradient(circle,#000 var(--r),transparent calc(var(--r) + .6px));mask-size:20px 20px;}
+.md.torn{clip-path:polygon(100% 0,100% 100%,0 100%,3% 96%,0 92%,4% 88%,1% 84%,5% 80%,0 76%,3% 72%,1% 68%,4% 64%,0 60%,3% 56%,1% 52%,5% 48%,0 44%,3% 40%,1% 36%,4% 32%,0 28%,3% 24%,1% 20%,5% 16%,0 12%,3% 8%,1% 4%,4% 0);}
+.md.circle{border-radius:50%;box-shadow:0 0 0 10px #fff,0 30px 60px -20px rgba(31,21,70,.5);overflow:hidden;}
+.shade{position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,rgba(23,17,46,.0) 0%,rgba(23,17,46,.55) 18%,rgba(23,17,46,.15) 45%,rgba(23,17,46,0) 70%);}
+.ring{position:absolute;inset:0;width:1080px;height:1920px;opacity:0;overflow:visible;}
+.ring path{fill:none;stroke:#A48FFF;stroke-width:11;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1800;stroke-dashoffset:1800;filter:drop-shadow(0 0 10px #856CF4) drop-shadow(0 0 22px #856CF4);}
+.lgw{position:absolute;left:115px;width:850px;top:740px;opacity:0;}
+.lrv{position:absolute;opacity:0;}
+.lrv .lt{position:absolute;inset:0;background:url(assets/img/logo_mapw.png) 0 0/100% 100% no-repeat;opacity:0;}
+
+/* النص */
+.tx{position:absolute;opacity:0;z-index:40;}
+.bgl{line-height:1.12;font-weight:600;letter-spacing:-.01em;}
+.sml-l{line-height:1.35;margin-top:10px;font-family:'Somar';}
+.w{display:inline-block;opacity:0;}
+.kw{position:relative;padding:0 .16em;margin:0 .03em;}
+.kw b{position:relative;font-weight:600;z-index:1;}
+.kw .kb{position:absolute;left:0;right:0;top:.12em;bottom:.04em;background:#856CF4;border-radius:.16em;transform-origin:100% 50%;transform:scaleX(0);}
+.onp .kb{box-shadow:0 0 0 6px #fff;}
+.tx .big b, .tx .sml b{color:inherit;}
+.shadowtxt .bgl{text-shadow:0 8px 30px rgba(23,17,46,.5);}
+
+/* ملصقات ورق ممزق */
+.tagw{position:absolute;left:0;right:0;top:420px;height:160px;opacity:0;perspective:900px;z-index:30;}
+.tag{position:absolute;left:50%;top:0;margin-left:-300px;width:600px;height:150px;opacity:0;transform-origin:50% 50%;
+  clip-path:polygon(0% 6%,5% 0%,12% 5%,20% 0%,30% 6%,40% 1%,50% 6%,60% 0%,70% 5%,80% 0%,90% 6%,100% 2%,98% 50%,100% 96%,92% 100%,82% 94%,72% 100%,62% 94%,52% 100%,42% 93%,32% 100%,22% 94%,12% 100%,4% 94%,0% 98%,2% 50%);}
+.tag i{position:absolute;left:0;top:0;bottom:0;width:80px;background:#1F1546;}
+.tag span{position:absolute;left:80px;right:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:76px;white-space:nowrap;}
+.tag.cream{background:#F3EEDF;color:#1F1546;} .tag.pur{background:#856CF4;color:#fff;} .tag.navy{background:#1F1546;color:#fff;} .tag.navy i{background:#856CF4;}
+.tag.lime{background:#DDEBC4;color:#1F1546;}
+.tag.lat span{direction:ltr;font-family:'DejaVu Serif',serif;font-size:72px;}
+.tag.one{position:absolute;margin-left:0;z-index:35;}
+.pxw{position:absolute;inset:0;z-index:70;pointer-events:none;}
+.px{position:absolute;opacity:0;}

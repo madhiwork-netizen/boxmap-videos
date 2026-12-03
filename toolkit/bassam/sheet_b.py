@@ -1,0 +1,32 @@
+import sys, json, subprocess
+from PIL import Image, ImageDraw, ImageFont
+n = sys.argv[1]
+mp4 = f'/home/claude/uiv2/final3/BOXMAP_v2_s{n}_bassam.mp4'
+d = json.load(open(f'/home/claude/hf/bassam{n}/timing.json')); LS = d['LS']
+F = lambda s: ImageFont.truetype('/home/claude/hf/bm35m/assets/fonts/somar.otf', s)
+TW, TH, LH = 405, 720, 150
+tiles = [('الغلاف', 0.05)] + [(' '.join(d['lines'][k]), round(LS[k] + 0.6 * (LS[k + 1] - LS[k]), 2)) for k in range(len(LS) - 1)] \
+        + [('الختامية · أثناء الكتابة', round(d['OUT'] + 1.6 + 0.075 * 6, 2)), ('الختامية · النهائية', round(d['OUT'] + 3.3, 2)), ('قص شبكة 3:4 للغلاف', -1)]
+cols = 4; rows = (len(tiles) + cols - 1) // cols
+S = Image.new('RGB', (cols * (TW + 20) + 20, 110 + rows * (TH + LH + 20)), (246, 243, 252)); dr = ImageDraw.Draw(S)
+dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4], capture_output=True, text=True).stdout)
+dr.text((S.width - 30, 55), f'BOXMAP S{n} · قالب بسام · المدة {dur:.2f} ث', font=F(40), fill=(28, 24, 43), anchor='rm', direction='rtl')
+for j, (txt, t) in enumerate(tiles):
+    x = 20 + (j % cols) * (TW + 20); y = 110 + (j // cols) * (TH + LH + 20)
+    if t < 0:
+        im = Image.open(f'/home/claude/v2m/{n}/BOXMAP_v2_s{n}_bassam_cover.jpg').convert('RGB').crop((0, 240, 1080, 1680))
+        im = im.resize((TW, int(TW * 1440 / 1080))); S.paste(im, (x, y + (TH - im.height) // 2))
+        dr.text((x + TW - 8, y + TH + 28), txt, font=F(30), fill=(133, 108, 244), anchor='rm', direction='rtl'); continue
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(t), '-i', mp4, '-frames:v', '1', '/tmp/_f.png'], check=True)
+    S.paste(Image.open('/tmp/_f.png').convert('RGB').resize((TW, TH)), (x, y))
+    lab = (f'سطر {j} · ' if 0 < j <= len(LS) - 1 else '') + f'{t:.2f} ث'
+    dr.text((x + TW - 8, y + TH + 28), lab, font=F(30), fill=(133, 108, 244), anchor='rm', direction='rtl')
+    words = txt.split(); lines = ['']
+    for w in words:
+        tst = (lines[-1] + ' ' + w).strip()
+        if F(28).getlength(tst, direction='rtl') > TW - 16: lines.append(w)
+        else: lines[-1] = tst
+    for i, l in enumerate(lines[:3]):
+        dr.text((x + TW - 8, y + TH + 70 + i * 36), l, font=F(28), fill=(28, 24, 43), anchor='rm', direction='rtl')
+S.save(f'/home/claude/uiv2/final3/review_s{n}_bassam.jpg', quality=88)
+print('ok', n, dur)
