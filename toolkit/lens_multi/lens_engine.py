@@ -256,6 +256,7 @@ for a, b, big, keys in LINES:
     if keys:
         AU.append(f'<audio id="fx{n}" class="clip" src="assets/audio/click.mp3" data-start="{sp[keys[0]][1]:.3f}" data-duration="0.4" data-track-index="{14+n%2}" data-volume="0.35"></audio>'); n += 1
 AU.append(f'<audio id="fx{n}" class="clip" src="assets/audio/whoosh2.wav" data-start="{OUT:.3f}" data-duration="0.6" data-track-index="16" data-volume="0.45"></audio>')
+AU.append(f'<audio id="fxkeys" class="clip" src="assets/audio/keys.wav" data-start="{OUT+0.05+1.55:.3f}" data-duration="1.15" data-track-index="17" data-volume="0.9"></audio>')  # صوت كيبورد مع كتابة الموقع
 
 CSS = open(f'{PROJ}/style.css').read() + NCSS
 html = f'''<!doctype html>

@@ -2,13 +2,13 @@
 # بوكس ماب — سكريبت 38 «العميل ما يهمه الكرتون» بأسلوب «عدسة الكاميرا» — يولّد index.html
 NN = 38
 LINES = [
-    (0, 8, 6, [5, 8]),
-    (9, 16, 12, [9, 12]),
-    (17, 25, 21, [19, 25]),
-    (26, 32, 29, [28, 30]),
-    (33, 39, 36, [35, 39]),
-    (40, 51, 47, [42, 51]),
-    (52, 57, 55, [53, 57]),
+    (0, 8, 6, [8]),
+    (9, 16, 12, [12]),
+    (17, 25, 21, [25]),
+    (26, 32, 29, [28]),
+    (33, 39, 36, [35]),
+    (40, 51, 47, [42]),
+    (52, 57, 55, [57]),
 ]
 SEC = ['01 · HOOK', '02 · PROBLEM', '02 · PROBLEM', '02 · PROBLEM', '02 · PROBLEM', '03 · SOLUTION', '03 · SOLUTION']
 OVL = [
@@ -91,12 +91,10 @@ PAIR = {i for i in range(len(sp) - 1) if sp[i][0].lower() == 'box' and sp[i + 1]
 # قاعدة: ممنوع خلفية بنفسجية على كلمتين ورا بعض (الزوج box map يحسب كلمة وحدة)
 L2 = []
 for a, b, big, keys in LINES:
-    ks = [p for p in sorted(PAIR) if a <= p <= b]          # اسم المتجر دايم مميّز
-    occ = set(ks) | {p + 1 for p in ks}
-    for i in sorted(keys):
-        if i in occ or (i - 1) in occ or (i + 1) in occ: continue
-        ks.append(i); occ.add(i)
-    L2.append((a, b, big, sorted(ks)))
+    # قاعدة المالك: كلمة وحدة فقط مميّزة في كل سطر — اسم المتجر إن وجد، وإلا أول كلمة في القائمة (الأهم)
+    pr = [p for p in range(a, b + 1) if p in PAIR or 'بوكس ماب' in disp(sp[p][0])]
+    ks = pr[:1] if pr else list(keys[:1])
+    L2.append((a, b, big, ks))
 LINES = L2
 VO_END = sp[-1][2]; OUT = VO_END + 0.35; TOTAL = round(OUT + 3.6, 2)
 LS = [sp[a][1] for a, *_ in LINES] + [OUT]
@@ -245,16 +243,11 @@ for t in (LS[1], LS[SOL]):
     tl(f'tl.fromTo("#arcp",{{strokeDashoffset:1500,opacity:1}},{{strokeDashoffset:0,duration:.7,ease:"power2.inOut"}},{t-0.45:.3f});')
     tl(f'tl.to("#arcp",{{opacity:0,duration:.3}},{t+0.35:.3f});')
 
-# ---------- الختامية: دائرة ترسم + الشعار ----------
-OUTRO = '''<div id="outro"><svg viewBox="0 0 1080 1920"><circle id="oc" cx="540" cy="900" r="390"/><circle id="od" cx="540" cy="510" r="11"/></svg>
-<img id="olog" src="assets/img/logo.png" alt=""><div id="otag" dir="ltr"><span class="oc">w</span><span class="oc">w</span><span class="oc">w</span><span class="oc">.</span><span class="oc">b</span><span class="oc">o</span><span class="oc">x</span><span class="oc">m</span><span class="oc">a</span><span class="oc">p</span><span class="oc">.</span><span class="oc">s</span><span class="oc">a</span></div><div id="ohash">#غلّفها_صح</div></div>'''
-tl(f'tl.set("#outro",{{opacity:1}},{OUT:.3f});')
-tl(f'tl.fromTo("#oc",{{strokeDashoffset:2451}},{{strokeDashoffset:0,duration:1.1,ease:"power2.inOut"}},{OUT:.3f});')
-tl(f'tl.fromTo("#od",{{rotation:0,svgOrigin:"540 900",opacity:0}},{{rotation:-360,svgOrigin:"540 900",opacity:1,duration:1.1,ease:"power2.inOut"}},{OUT:.3f});')
-tl(f'tl.fromTo("#olog",{{scale:.6,opacity:0,filter:"blur(12px)"}},{{scale:1,opacity:1,filter:"blur(0px)",duration:.6,ease:"power3.out"}},{OUT+0.45:.3f});')
-tl(f'tl.fromTo("#otag",{{y:30,opacity:0}},{{y:0,opacity:1,duration:.4,ease:"power3.out"}},{OUT+0.85:.3f});')
-tl(f'tl.fromTo("#otag .oc",{{opacity:0,y:18,scale:.92,filter:"blur(8px)"}},{{opacity:1,y:0,scale:1,filter:"blur(0px)",duration:.5,ease:"power3.out",stagger:.04}},{OUT+0.85:.3f});')
-tl(f'tl.fromTo("#ohash",{{scale:.5,opacity:0}},{{scale:1,opacity:1,duration:.4,ease:"back.out(2)"}},{OUT+1.15:.3f});')
+# ---------- الختامية الكحلية (نفس قالب UI) ----------
+import sys as _s; _s.path.insert(0, '/home/claude/hf')
+from navy_outro import navy_outro
+OUTRO, NCSS, NJ, NEND = navy_outro(OUT)
+J.extend(NJ)
 
 # ---------- HUD الكاميرا ----------
 secs = []
@@ -287,8 +280,9 @@ for a, b, big, keys in LINES:
     if keys:
         AU.append(f'<audio id="fx{n}" class="clip" src="assets/audio/click.mp3" data-start="{sp[keys[0]][1]:.3f}" data-duration="0.4" data-track-index="{14+n%2}" data-volume="0.35"></audio>'); n += 1
 AU.append(f'<audio id="fx{n}" class="clip" src="assets/audio/whoosh2.wav" data-start="{OUT:.3f}" data-duration="0.6" data-track-index="16" data-volume="0.45"></audio>')
+AU.append(f'<audio id="fxkeys" class="clip" src="assets/audio/keys.wav" data-start="{OUT+0.05+1.55:.3f}" data-duration="1.15" data-track-index="17" data-volume="0.9"></audio>')  # صوت كيبورد مع كتابة الموقع
 
-CSS = open(f'{PROJ}/style.css').read()
+CSS = open(f'{PROJ}/style.css').read() + NCSS
 html = f'''<!doctype html>
 <html lang="ar">
 <head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
