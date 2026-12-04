@@ -399,11 +399,9 @@ OH, NCSS, NJ, NEND = navy_outro(OUT); J.extend(NJ)
 
 # ---------- الغلاف ----------
 c1, c2, cimg = COVER
-cs = 150
-while tw(c2, cs) * 1.06 + 128 > 930 and cs > 80: cs -= 4
 cim = fetch_img(cimg['img']); save(crop(cim, 860, 620, cimg.get('fx', .5), cimg.get('fy', .5)), 'c1.jpg', 93)
-CV = (f'<div id="cover"><div class="cv1">{c1}</div><div class="cv2"><span style="--cs:{cs}px">{c2}</span></div>'
-      f'<div class="cvc"><img src="assets/img/c1.jpg" alt=""></div><img class="cvl" src="assets/img/logo.png" alt=""></div>')
+from cover_spec import cover_html
+CV = cover_html(c1, c2, 'assets/img/c1.jpg')
 tl('tl.set("#cover",{opacity:0},0.22);')
 
 # ---------- الصوت ----------
