@@ -3,9 +3,9 @@
 ## 41
 ```
 [Saudi Najdi accent, natural, slightly fast pace, bold, intriguing] تحس يومك كله تجهيز وتغليف طلبات؟
-[Saudi Najdi accent, natural, slightly fast pace] وكل شوي توقف، عشان كرتون ما ضبط معك؟
+[Saudi Najdi accent, natural, slightly fast pace] وكل شوي تَوَقَّفْ، عشان كرتون ما ضبط معك؟
 [Saudi Najdi accent, natural, slightly fast pace] أو كرتون تَضَرَّرْ وتحتاج تبدّله؟
-[Saudi Najdi accent, natural, slightly fast pace] هالأشياء الصغيرة تتراكم، وتضيّع وقت فريقك.
+[Saudi Najdi accent, natural, slightly fast pace] هالأشياء الصغيرة تتراكم، وتضَيَّع وقت فريقك.
 [Saudi Najdi accent, natural, slightly fast pace] جهّز نفسك بكراتين مناسبة لشغلك من البداية.
 [Saudi Najdi accent, confident, upbeat] بُوكْسماب توفّر كراتين قويّة وسِمِيكة تتحمّل الأوزان.
 [Saudi Najdi accent, natural, slightly fast pace, warm, confident] خَلّ وقت فريقك يروح لإنجاز الطلبات، مو إعادة تجهيزها!
