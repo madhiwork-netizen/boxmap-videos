@@ -5,7 +5,7 @@
 [Saudi Najdi accent, natural, slightly fast pace, bold, intriguing] تعرف وش أول شي يشوفه عميلك قبل منتجك؟
 [Saudi Najdi accent, natural, slightly fast pace] الكرتون اللي وصل فيه طلبه!
 [Saudi Najdi accent, natural, slightly fast pace] تخيّل ينتظر طلبه أيام، وبالأخير يستلم تغليف متضرّر.
-[Saudi Najdi accent, natural, slightly fast pace] حتى لو منتجك ممتاز، الانطباع الأول تأثّر.
+[Saudi Najdi accent, natural, slightly fast pace] حتى لو منتجك ممتاز، الانطباع الأول تَأَثَّرْ.
 [Saudi Najdi accent, natural, slightly fast pace] لا تهمل هالتفصيلة في تجربة العميل.
 [Saudi Najdi accent, confident, upbeat] كراتين بُوكْسماب بقوّتها تساعد تحافظ على شكل الشُّحْنة.
 [Saudi Najdi accent, natural, slightly fast pace, warm, confident] خَلّ تجربة عميلك تبدأ بشكل يليق بمتجرك!
