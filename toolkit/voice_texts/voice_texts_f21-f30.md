@@ -73,7 +73,7 @@
 [Saudi Najdi accent, natural, slightly fast pace] وتدفع كهرباء وتشغيل عليها.
 [Saudi Najdi accent, natural, slightly fast pace] طيب ليه ما تستغلها في زيادة مخزونك؟
 [Saudi Najdi accent, natural, slightly fast pace] ابدأ بتَحْسِين طريقة رَصّ الكراتين.
-[Saudi Najdi accent, confident, upbeat] كراتين بُوكْسماب تساعدك تستغل الارتفاع، بفضل قوّتها وسَمَاكِتْهَا.
+[Saudi Najdi accent, confident, upbeat] كراتين بُوكْسماب تساعدك تستغل الارتفاع، بفضل قوّتها.
 [Saudi Najdi accent, natural, slightly fast pace, warm, confident] لا تخلّي المساحة المدفوعة تظل بدون استفادة!
 ```
 
