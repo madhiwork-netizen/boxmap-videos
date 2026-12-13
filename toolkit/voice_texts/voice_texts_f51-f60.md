@@ -92,7 +92,7 @@
 ```
 [Saudi Najdi accent, natural, slightly fast pace, bold, intriguing] يا أصحاب المتاجر، عندي سؤال!
 [Saudi Najdi accent, natural, slightly fast pace] وش أكثر شي يتعبكم في المستودع؟
-[Saudi Najdi accent, natural, slightly fast pace] قلّة المساحة؟ تلف المنتجات؟ ولا المرتجعات؟
+[Saudi Najdi accent, natural, slightly fast pace] قلّة المساحة؟ تَلَفْ المنتجات؟ ولا المرتجعات؟
 [Saudi Najdi accent, natural, slightly fast pace] ترى بعض هالمشاكل تبدأ من الكرتون نفسه.
 [Saudi Najdi accent, natural, slightly fast pace] خصوصًا إذا ما يتحمّل الوزن والتكديس.
 [Saudi Najdi accent, confident, upbeat] بُوكْسماب توفّر كراتين قويّة وسِمِيكة، تساعدك بالتخزين والحماية.
