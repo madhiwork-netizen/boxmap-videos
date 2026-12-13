@@ -1,4 +1,71 @@
 {
-  "rule": "فكرة كل مقطع (الاستعارة البصرية + الافتتاحية + تسلسل تقنيات بسام) ما تتكرر خلال آخر 10 مقاطع، وتختلف في 3 محاور على الأقل عن المقطع اللي قبله (قرار صاحب المتجر 13 ديسمبر 2026). الإنسان في مشهد واحد بس لكل مقطع.",
-  "ideas": []
+ "rule": "فكرة كل مقطع (الاستعارة البصرية + الافتتاحية + تسلسل تقنيات بسام) ما تتكرر خلال آخر 10 مقاطع، وتختلف في 3 محاور على الأقل عن المقطع اللي قبله (قرار صاحب المتجر 13 ديسمبر 2026). الإنسان في مشهد واحد بس لكل مقطع.",
+ "ideas": [
+  {
+   "video": "f01",
+   "date": "2026-12-13",
+   "idea": "عدّاد سعة المستودع — رقم 100% ضخم مفرّغ ورا كوم كراتين، ثم مؤشر يكشف إن البضاعة الفعلية 35% بس والباقي هواء بين كراتين ما تنرص",
+   "metaphor": "عدّاد سعة المستودع (100% مقابل 35% بضاعة فعلية)",
+   "opening": "رقم 100% ضخم مفرّغ ورا كوم كراتين مقصوص (نص ورا الأشياء)",
+   "techniques": "outline → card+gauge → full duo → torn+ring → pixel+wipe → sticker+boxes → logo(human) → full video",
+   "palette": "lav, navy, dpur, paper, black, purple, lav→purple, gray footage",
+   "media": "صور 7 + فيديو 1",
+   "human": "سطر 6 (لحظة الشعار)"
+  },
+  {
+   "video": "f11",
+   "date": "2026-12-13",
+   "idea": "رحلة الطلبية — كرت حالة «تم الشحن» ومسار يرسم نفسه، ثم ختم «تالف» ينضرب على الكرتون لحظة الوصول",
+   "metaphor": "رحلة الطلبية بحالة شحن وختم «تالف» عند الوصول",
+   "opening": "كرت صورة لكرتون على الطريق + شارة «تم الشحن» + مسار ونقطة تتحرك",
+   "techniques": "card+status → card+stamp → strip → chat(video) → torn+ring → duologo → tag → full",
+   "palette": "lav, black, navy, off-white chat, lav, dark duo, lav, color photo",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 4 (محادثة: تحميل طلب جديد بالفان)"
+  },
+  {
+   "video": "f21",
+   "date": "2026-12-13",
+   "idea": "إيصال الأرباح — عدّاد مبيعات يطلع، ثم فاتورة تنطبع سطر سطر وتخصم الإيجار والرواتب والشحن والتشغيل حتى يبان الصافي",
+   "metaphor": "فاتورة تنطبع وتخصم من المبيعات",
+   "opening": "عدّاد مبيعات يعدّ بالريال فوق كرت شاشة رسم بياني",
+   "techniques": "card+counter → receipt → torn+ring → sticker+coins falling → full duo video(human) → logo(object) → strip → split",
+   "palette": "navy, dark photo+paper receipt, lav, purple, duo, lav→purple, navy, black",
+   "media": "صور 9 + فيديو 1",
+   "human": "سطر 5 (عامل شايل كرتون مناسب)"
+  },
+  {
+   "video": "f31",
+   "date": "2026-12-13",
+   "idea": "أول نظرة — عدسة دائرية تنفتح على الكرتون عند الباب، ثم شاشة جوال تقييمها ينزل من 4.9 لـ 2.1 بسبب تغليف متضرر",
+   "metaphor": "أول نظرة للعميل + تقييم نجوم ينزل على شاشة جوال",
+   "opening": "دائرة (عدسة) تنفتح على كرتون عند باب على خلفية سوداء",
+   "techniques": "iris → halftone+band → full photo(human) → pixel → phone+stars → full duo video → duologo → sticker → full color",
+   "palette": "black, lav, gray photo, navy, purple, duo, dark duo, lav, color photo",
+   "media": "صور 9 + فيديو 1",
+   "human": "سطر 3 (عامل قاعد ينتظر بالمستودع)"
+  },
+  {
+   "video": "f41",
+   "date": "2026-12-13",
+   "idea": "يوم التاجر على الساعة — عقارب تدور فوق غرفة التغليف، وشريط وقت يوقف كل شوي، وعدّاد دقايق ضايعة يتراكم",
+   "metaphor": "الوقت: ساعة تدور + شريط وقت يتوقف + دقايق ضايعة تتراكم",
+   "opening": "ساعة حائط تدور فوق كرت فيديو غرفة التغليف على بنفسجي صلب",
+   "techniques": "card+clock(video) → card+timeline pauses → split swap → card+counter(video) → full duo video(human) → logo(object) → sticker+weights → full video",
+   "palette": "purple, paper, navy, lav, duo, lav→purple, lav, gray footage",
+   "media": "صور 5 + فيديو 4",
+   "human": "سطر 5 (عامل ماشي بالكرتون بين الرفوف)"
+  },
+  {
+   "video": "f51",
+   "date": "2026-12-13",
+   "idea": "مسابقة واختبار مختبر — سؤال باختيارين ومؤقت، «لا» ضخمة مفرّغة، قائمة فحص بعلامات صح، وعدّاد كيلو يطلع لـ 80KG",
+   "metaphor": "مسابقة سؤال + اختبار مختبر بقائمة فحص وعدّاد كيلو",
+   "opening": "كرت سؤال باختيارين (نعم/لا) ومؤقت يخلص على لافندر",
+   "techniques": "card+quiz → outline «لا» → pixel → checklist → full video → sticker+KG counter(human) → torn+ring",
+   "palette": "lav, black, navy, paper, gray footage, purple, lav",
+   "media": "صور 7 + فيديو 1",
+   "human": "سطر 6 (عامل يرص كراتين ثقيلة)"
+  }
+ ]
 }
