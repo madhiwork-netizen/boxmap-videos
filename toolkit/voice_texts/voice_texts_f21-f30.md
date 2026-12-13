@@ -6,7 +6,7 @@
 [Saudi Najdi accent, natural, slightly fast pace] بعد الإيجار والرواتب والشحن والتشغيل؟
 [Saudi Najdi accent, natural, slightly fast pace] لا تنسى تكلفة المنتجات اللي تِتْلَف.
 [Saudi Najdi accent, natural, slightly fast pace] ولا تكلفة المرتجعات اللي تستهلك هامشك الربحي.
-[Saudi Najdi accent, natural, slightly fast pace] أحيانًا تحسين بسيط بالتغليف يخفّف هالخسائر.
+[Saudi Najdi accent, natural, slightly fast pace] أحيانًا تَحْسِين بسيط بالتغليف يخفّف هالخسائر.
 [Saudi Najdi accent, confident, upbeat] كراتين بُوكْسماب قويّة وسِمِيكة لحماية مخزونك وشُحْناتك.
 [Saudi Najdi accent, natural, slightly fast pace, warm, confident] مو المهم كم تبيع، المهم كم تحتفظ من ربحك!
 ```
@@ -73,7 +73,7 @@
 [Saudi Najdi accent, natural, slightly fast pace] وتدفع كهرباء وتشغيل عليها.
 [Saudi Najdi accent, natural, slightly fast pace] طيب ليه ما تستغلها في زيادة مخزونك؟
 [Saudi Najdi accent, natural, slightly fast pace] ابدأ بتحسين طريقة رَصّ الكراتين.
-[Saudi Najdi accent, confident, upbeat] كراتين بُوكْسماب تساعدك تستغل الارتفاع، بفضل قوّتها وسَماكتها.
+[Saudi Najdi accent, confident, upbeat] كراتين بُوكْسماب تساعدك تستغل الارتفاع، بفضل قوّتها وسَمَاكَتْها.
 [Saudi Najdi accent, natural, slightly fast pace, warm, confident] لا تخلّي المساحة المدفوعة تظل بدون استفادة!
 ```
 
