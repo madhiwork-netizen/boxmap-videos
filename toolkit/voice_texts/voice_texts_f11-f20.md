@@ -24,12 +24,12 @@
 
 ## 13
 ```
-[Saudi Najdi accent, natural, slightly fast pace, bold, intriguing] كل ما وصلت شُحْنة متضرّرة، تلوم شركة الشحن؟
+[Saudi Najdi accent, natural, slightly fast pace, bold, intriguing] كل ما اوْصَلَت شُحْنة متضرّرة، تلوم شركة الشحن؟
 [Saudi Najdi accent, natural, slightly fast pace] طيب سألت نفسك عن الكرتون اللي استخدمته؟
 [Saudi Najdi accent, natural, slightly fast pace] هل يتحمّل وزن المنتج؟ وهل يتحمّل التكديس؟
 [Saudi Najdi accent, natural, slightly fast pace] لأن التغليف جزء أساسي من حماية الشُّحْنة.
 [Saudi Najdi accent, natural, slightly fast pace] مو كفاية تحط المنتج داخل أي كرتون وتقفله.
-[Saudi Najdi accent, confident, upbeat] اختار كراتين بُوكْسماب القوية والسِّمِيكَة.
+[Saudi Najdi accent, confident, upbeat] اختار كراتين بُوكْسماب القويّة والسِّمِيكة.
 [Saudi Najdi accent, natural, slightly fast pace, warm, confident] ابدأ حماية الشُّحْنة من عندك!
 ```
 
