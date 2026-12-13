@@ -10,4 +10,5 @@ cp -f "$SRC/uiv2/image_log.json" /home/claude/uiv2/image_log.json
 # التسجيلات والسكريبتات (حالة الفريق)
 R="$(cd "$SRC/.." && pwd)"; [ -d "$R/state/v2m" ] && cp -rn "$R/state/v2m/." /home/claude/v2m/
 mkdir -p /home/claude/v2; [ -f "$R/state/BOXMAP_scripts_22-81.md" ] && cp -n "$R/state/BOXMAP_scripts_22-81.md" "$R/state/team_state.md" /home/claude/v2/
+cp -n "$SRC/uiv2/idea_log.json" /home/claude/uiv2/idea_log.json 2>/dev/null
 echo "BOXMAP toolkit installed"
