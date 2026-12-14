@@ -15,4 +15,4 @@ L = [
                                  dict(t='tag', at=34, big=[34, 35], small=[36, 37, 38, 39], label='كراتين بوكس ماب', tags=[('قوية', 34, 'cream'), ('سميكة', 35, 'navy')])]),
  dict(a=40, b=46, key=45, parts=[dict(t='full', m=dict(vid='6170601', ss=0.5), mode='color', zone='top', rec=True, big=[44, 45, 46], small=[40, 41, 42, 43])]),
 ]
-COVER = ('عميلك بيصوّر', 'طلبك', dict(img='5025657', fx=.45))
+COVER = ('عميلك يصوّر', 'طلبك', dict(img='5025657', fx=.45))
