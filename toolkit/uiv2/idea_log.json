@@ -642,6 +642,78 @@
    "media": "صور 5 + فيديو 2",
    "human": "سطر 5 (فيديو رجل من ظهره يشيل كرتون للفان)",
    "drawing_scene": null
+  },
+  {
+   "video": "f09",
+   "date": "2026-12-14",
+   "idea": "الشكل مقابل الحقيقة — كومة مرتبة بالشمس، شاشة منقسمة الشكل/الحقيقة، سؤال عشوائي أو مدروس، مؤشر الضغط، وختم «سليم» بالنهاية",
+   "metaphor": "الشكل مقابل الحقيقة: المرتّب مو دايم يتحمّل",
+   "opening": "لقطة كاملة لكراتين مكدسة جنب شباك والكلام تحت",
+   "techniques": "full photo bottom → split الشكل/الحقيقة → card+quiz → card+gauge ضغط → card(human) → duologo(video) → card+stamp سليم",
+   "palette": "color photo, navy, lav, navy, paper, dark duo, black",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (رجل بكاب أسود يكتب على كرتون)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f19",
+   "date": "2026-12-14",
+   "idea": "اختبار ما وراء الشكل — بطاقة «شكله؟/سعره؟»، عدسة على كرتون عند الباب، شارة «وصل» فوق فان، حافة ممزقة على كرتون FRAGILE، وفيديو كراتين بالشمس",
+   "metaphor": "ما وراء الشكل: الكرتون اختبار حماية مو واجهة",
+   "opening": "بطاقة «شكله؟ / سعره؟» تنقلب على لافندر",
+   "techniques": "tag → iris → card+status وصل → torn+ring → card(human) → duologo+tag → full video",
+   "palette": "lav, black, navy, lav, paper, dark duo→lav, color footage",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (رجل بلحية وجاكيت بني شايل كرتون عند الباب)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f29",
+   "date": "2026-12-14",
+   "idea": "فاتورة اكتساب العميل — عدّاد تكلفة العميل فوق شاشة جوال، إيصال إعلان/خصم/محتوى، ختم «متضرر»، غرفة فاضية بديوتون، وفيديو كراتين بالنهاية",
+   "metaphor": "فاتورة اكتساب العميل: كل الريالات تضيع عند الباب",
+   "opening": "عدّاد «تكلفة العميل» بالريال يطلع فوق كرت شاشة جوال على كحلي",
+   "techniques": "card+counter ريال → receipt تسويق → card+stamp متضرر → full duo center → card(human) → duologo+strip → full video",
+   "palette": "navy, dark photo+paper, black, dark duo, lav, dark duo→navy, color footage",
+   "media": "صور 7 + فيديو 1",
+   "human": "سطر 5 (مندوب بتيشيرت DELIVERY شايل كرتون كبير)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f39",
+   "date": "2026-12-14",
+   "idea": "العميل اللي اختفى — كرتون عند الباب يختفي ببلوكات بكسل، عدّاد فرق السعر، عدسة على كراتين عند البيت، تقييم ينكتب، وفيديو رفوف",
+   "metaphor": "العميل اللي اختفى: مو السعر، الانطباع عند الاستلام",
+   "opening": "كرتون جنب باب ينكشف ويختفي ببلوكات بكسل على أسود",
+   "techniques": "pixel → card+counter فرق السعر → iris → chat تقييم → card(human) → duologo+tag → full video",
+   "palette": "black, purple, navy, white chat, paper, dark duo→lav, gray footage",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (رجل بكاب أسود وتيشيرت أبيض شايل كراتين)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f49",
+   "date": "2026-12-14",
+   "idea": "محضر الجرد — كاميرا REC على مستودع، قائمة ✗ للمشاكل، ساعة الجرد تدور، شاشة منقسمة عشوائي/منظم، وفيديو بالنهاية",
+   "metaphor": "محضر الجرد: كل مشكلة تنسجل والوقت يدور",
+   "opening": "إطار كاميرا REC بزوايا بيضاء وفلاش فوق صورة مستودع طبليات كراتين",
+   "techniques": "full+REC+flash → checks ✗ → card+clock → split عشوائي/منظم → card(human) → duologo+tag → full video",
+   "palette": "color photo, paper, purple, black, lav, dark duo→lav, color footage",
+   "media": "صور 7 + فيديو 1",
+   "human": "سطر 5 (رجل بسماعات وسترة بين رفوف الكراتين)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f59",
+   "date": "2026-12-14",
+   "idea": "استطلاع أصحاب المتاجر — سؤال ينكتب، عدسة على فيديو غرفة كراتين، قائمة المشاكل ✗، ختم «السبب»، وسؤال أخير بخيارين للتعليقات",
+   "metaphor": "استطلاع مفتوح: وش أكثر مشكلة تتكرر؟ والجواب يرجع للكرتون",
+   "opening": "سؤال «يا أصحاب المتاجر» ينكتب حرف حرف تحت صورة كراتين",
+   "techniques": "chat(photo) → iris(video) → checks ✗ → card+stamp السبب → card(human) → duologo+tag → card+quiz",
+   "palette": "white chat, black, paper, navy, paper, dark duo→lav, lav",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (رجل بكاب أبيض وجاكيت)",
+   "drawing_scene": null
   }
  ]
 }
