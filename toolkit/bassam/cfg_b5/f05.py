@@ -7,7 +7,7 @@ IDEA = dict(metaphor='رفوف مدفوعة وفاضية: مؤشر الاستف�
             palette='black, navy, paper, lav, purple, dark duo→lav, color footage', media='صور 6 + فيديو 1', human='سطر 4 (مسؤول المستودع: المشكلة تبدأ من اختيار الكرتون)', drawing_scene=None)
 L = [
  dict(a=0, b=6, key=6, parts=[dict(t='pixel', bg='black', m=dict(img='28774510'), mode='color', big=[5, 6], small=[0, 1, 2, 3, 4])]),
- dict(a=7, b=13, key=13, parts=[dict(t='card', bg='navy', m=dict(img='5498025'), card=(150, 600, 780, 700), rot=2, w=dict(kind='stamp', text='خطر', at=13), big=[12, 13], small=[7, 8, 9, 10, 11])]),
+ dict(a=7, b=13, key=13, parts=[dict(t='card', bg='navy', m=dict(img='u:1577703762212-d2ea532f9fc0', fx=.42, fy=.38, zoom=1.5), card=(150, 600, 780, 700), rot=2, w=dict(kind='stamp', text='خطر', at=13), big=[12, 13], small=[7, 8, 9, 10, 11])]),
  dict(a=14, b=21, key=20, parts=[dict(t='card', bg='paper', m=dict(vid='40476051', ss=1.0), card=(150, 560, 780, 640), rot=-1, w=dict(kind='gauge', n0=100, n1=40, at=20, label='الاستفادة من الرفوف'), big=[19, 20, 21], small=[14, 15, 16, 17, 18])]),
  dict(a=22, b=27, key=25, parts=[dict(t='card', bg='lav', m=dict(img='4484150', fy=.3), card=(150, 620, 780, 760), rot=2, big=[25, 26, 27], small=[22, 23, 24])]),
  dict(a=28, b=34, key=31, parts=[dict(t='card', bg='purple', m=dict(img='39223826'), card=(150, 600, 780, 640), rot=-2, w=dict(kind='counter', n0=0, n1=120, unit='KG', label='الوزن فوقه', at=31, dur=1.0, x=110, y=1130), big=[30, 31], small=[28, 29], small2=[32, 33, 34])]),

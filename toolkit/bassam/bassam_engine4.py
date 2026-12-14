@@ -614,7 +614,7 @@ def T_receipt(S, X, sid, t0, t1):
     rows = X['rows']; ry = 520; rows_h = ''
     for j, (wi, amt) in enumerate(rows):
         idx = wi if isinstance(wi, list) else [wi]
-        rows_h += (f'<div class="rrow" style="top:{ry+j*120}px">' + block(idx, fitr(idx, 64, 470), INK, 'right:40px;top:0;text-align:right;white-space:nowrap', S['key'])
+        rows_h += (f'<div class="rrow" style="top:{ry+j*120}px">' + block(idx, fitr(idx, 64, 390), INK, 'right:40px;top:0;text-align:right;white-space:nowrap', S['key'])
                    + f'<span class="ramt" id="ra{sid}_{j}">{amt}</span></div>')
     tot_y = ry + len(rows) * 120 + 30
     H_.append(f'<div class="scn" id="{sid}" style="background:#1a1a1a"><div class="fb"><img src="{full}" style="opacity:.45;left:0;top:0;width:1080px;height:1920px"></div>'

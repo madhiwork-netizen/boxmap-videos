@@ -6,7 +6,7 @@ IDEA = dict(metaphor='شحنة وحدة وفاتورتها: تعويض + است�
             techniques='card+status → card+stamp → receipt → card+counter → card(human) → duologo+tag → full video',
             palette='lav, black, dark photo+paper, navy, paper, dark duo→lav, color footage', media='صور 6 + فيديو 1', human='سطر 5 (التاجر يراجع: التغليف ما كان بالمستوى)', drawing_scene=None)
 L = [
- dict(a=0, b=6, key=6, parts=[dict(t='card', bg='lav', m=dict(img='5025512'), card=(150, 620, 780, 700), rot=2, w=dict(kind='status', text='تم الشحن', at=3), big=[5, 6], small=[0, 1, 2, 3, 4])]),
+ dict(a=0, b=6, key=6, parts=[dict(t='card', bg='lav', m=dict(img='5025512', fx=.42, zoom=1.15), card=(150, 620, 780, 700), rot=2, w=dict(kind='status', text='تم الشحن', at=3), big=[5, 6], small=[0, 1, 2, 3, 4])]),
  dict(a=7, b=11, key=11, parts=[dict(t='card', bg='black', m=dict(img='9594425'), card=(150, 600, 780, 700), rot=-2, w=dict(kind='stamp', text='متضرر', at=11), big=[10, 11], small=[7, 8, 9])]),
  dict(a=12, b=16, key=14, parts=[dict(t='receipt', m=dict(img='7054757'), small=[], head='فاتورة الطلب', total_label='الخسارة', total='− 1,700',
                                       rows=[([12, 13, 14], '− 850'), ([15, 16], '− 850')])]),

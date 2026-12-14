@@ -13,6 +13,6 @@ L = [
  dict(a=29, b=36, key=35, parts=[dict(t='full', m=dict(vid='10472351', ss=0.3), mode='color', zone='top', big=[34, 35, 36], small=[29, 30, 31, 32, 33])]),
  dict(a=37, b=41, key=40, parts=[dict(t='duologo', m=dict(img='27111449'), mode='duod', small=[37, 38], logo_word=39),
                                  dict(t='tag', at=40, big=[40, 41], small=[], label='كراتين بوكس ماب', tags=[('قوية', 40, 'cream'), ('سميكة', 41, 'navy')])]),
- dict(a=42, b=46, key=43, parts=[dict(t='full', m=dict(img='8377802'), mode='color', zone='top', big=[42, 43, 44], small2=[45, 46])]),
+ dict(a=42, b=46, key=43, parts=[dict(t='full', m=dict(img='u:1638847868668-a05a2f69622f'), mode='color', zone='top', big=[42, 43, 44], small2=[45, 46])]),
 ]
 COVER = ('لا تلوم', 'شركة الشحن', dict(img='12585837'))
