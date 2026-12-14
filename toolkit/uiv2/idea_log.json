@@ -570,6 +570,78 @@
    "media": "صور 7 + فيديو 1",
    "human": "سطر 5 (شخص شايل كرتون كبير يغطيه — تبان الرجلين بس)",
    "drawing_scene": null
+  },
+  {
+   "video": "f08",
+   "date": "2026-12-14",
+   "idea": "قبل ما تشتري — شريط ممر رفوف، ختم «انتظر» على رفوف فاضية، عدسة على كراتينك الحالية، قائمة فحص الرص والارتفاع، وفيديو كراتين جاهزة",
+   "metaphor": "فحص قبل الشراء: الحل في كراتينك مو في رفوف جديدة",
+   "opening": "شريط صورة طولي لممر رفوف مستودع يطلع من تحت على كحلي",
+   "techniques": "strip → card+stamp انتظر → iris → checks ✓ → card(human) → duologo+tag → full video",
+   "palette": "navy, black, black, paper, lav, dark duo→lav, color footage",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (رجل بكاب وسترة يدفّ عربة كراتين عند الفان)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f18",
+   "date": "2026-12-14",
+   "idea": "دفتر التعويضات — بطاقة سؤال تنقلب، عدّاد مرات التعويض فوق كومة كراتين منهارة، أوراق ممزقة بدائرة، فاتورة الشحن والوقت، وفيديو رفوف بالنهاية",
+   "metaphor": "دفتر التعويضات: كل تعويض له فاتورة أكبر من قيمة المنتج",
+   "opening": "بطاقة «كم مرة؟ / عوضت» تنقلب على لافندر",
+   "techniques": "tag سؤال → card+counter مرات → torn+ring أوراق → receipt → card(human) → duologo+tag → full video",
+   "palette": "lav, navy, lav, dark photo+paper, paper, dark duo→lav, gray footage",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (رجل بتيشيرت أخضر شايل كرتونين يغطون وجهه)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f28",
+   "date": "2026-12-14",
+   "idea": "تسريب الأرباح — رسم بياني «على الورق»، عدّاد الأرباح ينزل، قائمة ✗ (يتلف/يرجع/يختفي)، رزنامة تتكرر، وفيديو ممر المستودع",
+   "metaphor": "تسريب صغير في خزان الأرباح: التفاصيل تسحب بصمت",
+   "opening": "صورة رسوم بيانية على الورق بلون ديوتون والكلمة بالنص على بنفسجي غامق",
+   "techniques": "full duo center → card+counter ↓ → checks ✗ → card+calflip → card(human) → duologo+strip → full video",
+   "palette": "dark duo, navy, paper, lav, paper, dark duo→navy, color footage",
+   "media": "صور 7 + فيديو 1",
+   "human": "سطر 5 (رجل بلحية وطاقية وسترة قاعد بالفان بين الكراتين)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f38",
+   "date": "2026-12-14",
+   "idea": "ذاكرة العميل — بطاقة «إعلانك / بعد فترة»، ساعة فوق رزنامة، عدسة على كرتون زجاج، ختم «متضرر»، وفيديو غرفة كراتين بالنهاية",
+   "metaphor": "ذاكرة العميل: ينسى الإعلان والخصم ويتذكر الكرتون المتضرر",
+   "opening": "بطاقة «إعلانك / بعد فترة» تنقلب على لافندر",
+   "techniques": "tag → card+clock رزنامة → iris → card+stamp متضرر → card(human) → duologo+tag → full video",
+   "palette": "lav, purple, navy, black, lav, dark duo→lav, color footage",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (ذراع رجل بكم أزرق شايل كرتون — بدون وجه)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f48",
+   "date": "2026-12-14",
+   "idea": "خط سير الطلب المتعطل — خط زمني يتوقف فوق فان، ختم «تأخر»، رسالة مشكلة التجهيز، شاشة منقسمة متضرر/بديل، وفيديو ممر المستودع",
+   "metaphor": "خط سير الطلب: كل توقف في التجهيز يأخر الشحنة",
+   "opening": "خط زمني بنقطتين توقف تحت كرت صورة فان مليان كراتين على ورق",
+   "techniques": "card+timeline → card+stamp تأخر → chat(photo) → split متضرر/بديل → card(human) → duologo+tag → full video",
+   "palette": "paper, black, white chat, navy, lav, dark duo→lav, color footage",
+   "media": "صور 7 + فيديو 1",
+   "human": "سطر 5 (رجل بتيشيرت أبيض بين أكوام الكراتين)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f58",
+   "date": "2026-12-14",
+   "idea": "دفتر نصايح التاجر الجديد — كرتون مفتوح ينكشف بالبكسل، شاشة منقسمة التسويق/التخزين، مؤشر «من رأس مالك»، كومة كراتين بحافة ممزقة، وفيديو تحميل الفان",
+   "metaphor": "دفتر نصايح التاجر الجديد: المخزون رأس مالك",
+   "opening": "كرتون مفتوح من فوق ينكشف ببلوكات بكسل على أسود",
+   "techniques": "pixel → split تسويق/تخزين → card+gauge رأس المال → torn+ring → card video(human) → duologo+tag → full video",
+   "palette": "black, navy, navy, lav, lav, dark duo→lav, color footage",
+   "media": "صور 5 + فيديو 2",
+   "human": "سطر 5 (فيديو رجل من ظهره يشيل كرتون للفان)",
+   "drawing_scene": null
   }
  ]
 }
