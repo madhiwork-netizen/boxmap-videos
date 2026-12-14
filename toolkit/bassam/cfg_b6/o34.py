@@ -11,7 +11,7 @@ L = [
  dict(a=16, b=25, key=23, parts=[dict(t='card', bg='paper', m=dict(img='4483610'), card=(150, 560, 780, 700), rot=2, w=dict(kind='calflip', days=['1', '3', '6', '9', '12'], at=24, pos=(110, 1120)), big=[22, 23], small=[16, 17, 18, 19, 20, 21], small2=[24, 25])]),
  dict(a=26, b=32, key=31, parts=[dict(t='split', bg='navy', m=[dict(img='7203701', mode='gray'), dict(img='12354555', mode='color')], at2=30, labels=('مبعثرة', 'مرصوصة'), dim_a=True, big=[30, 31, 32], small=[26, 27, 28, 29])]),
  dict(a=33, b=40, key=34, parts=[dict(t='tag', big=[33, 34], small=[35, 36, 37, 38, 39, 40], label='الخسارة', tags=[('ما انباع', 33, 'cream'), ('التخزين', 38, 'navy')])]),
- dict(a=41, b=48, key=47, parts=[dict(t='duologo', m=dict(img='29454378'), mode='duod', small=[41, 42, 43], logo_word=44, small2=[45, 46, 47, 48])]),
+ dict(a=41, b=48, key=47, parts=[dict(t='duologo', m=dict(img='u:1577705998148-6da4f3963bc8', fy=.62, zoom=1.7), mode='duod', small=[41, 42, 43], logo_word=44, small2=[45, 46, 47, 48])]),
  dict(a=49, b=53, key=50, parts=[dict(t='card', bg='lav', m=dict(img='4487517'), card=(150, 620, 780, 760), rot=-2, big=[49, 50], small2=[51, 52, 53])]),
 ]
 COVER = ('بضاعتك تاكل', 'من جيبك', dict(img='u:1782405183299-f177ddb3f437'))
