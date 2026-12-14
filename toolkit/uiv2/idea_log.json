@@ -498,6 +498,42 @@
    "media": "صور 3 + فيديو 2",
    "human": "سطر 5 (العامل: الفرق مو بس في الترتيب)",
    "drawing_scene": null
+  },
+  {
+   "video": "f07",
+   "date": "2026-12-14",
+   "idea": "منحنى النمو مقابل الإيجار — عدّاد مبيعات يطلع فوق شاحنة على الطريق، عدسة تنفتح على غرفة مليانة، فاتورة إيجار ترتفع، ختم «عشوائي»، وآخر لقطة فيديو كراتين بشمس الغرفة",
+   "metaphor": "منحنى النمو: المبيعات تطلع والإيجار يلحقها إذا الرص غلط",
+   "opening": "عدّاد مبيعات %+ يطلع فوق كرت صورة شاحنة على الطريق على كحلي",
+   "techniques": "card+counter % → iris → receipt إيجار → card+stamp عشوائي → card(human) → duologo → full video",
+   "palette": "navy, black, dark photo+paper, paper, lav, dark duo, color footage",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (رجل بكاب ولحية شايل كرتون FRAGILE: الكرتون القوي يعطيك فرصة)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f17",
+   "date": "2026-12-14",
+   "idea": "الصندوق الأسود للرحلة — كاميرا REC على شاحنة، خط زمني لمراحل النقل، عدسة على الكرتون عند الباب، ختم «متضرر»، ولقطة فيديو تحميل الفان",
+   "metaphor": "الصندوق الأسود للرحلة: العميل ما يشوف الطريق، يشوف النتيجة بس",
+   "opening": "إطار كاميرا REC بزوايا بيضاء وفلاش فوق صورة شاحنة على الطريق",
+   "techniques": "full+REC+flash → card+timeline مراحل → iris الباب → card+stamp متضرر → card video(human) → duologo+tag → full photo",
+   "palette": "color photo, paper, navy, black, lav, dark duo→lav, color photo",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (رجل بكاب يحمّل الكراتين للفان — فيديو)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f27",
+   "date": "2026-12-14",
+   "idea": "عدّاد المساحة المدفوعة — أرضية مستودع فاضية تنكشف بالبكسل، عدّاد إيجار فوق كرتون فاضي مفتوح، فاتورة كهرباء وتشغيل، سؤال «تستغلها؟»، وآخر شي فيديو غرفة الكراتين",
+   "metaphor": "عدّاد المساحة المدفوعة: كل متر فاضي له فاتورة",
+   "opening": "أرضية مستودع وطبليات كراتين تنكشف ببلوكات بكسل على كحلي",
+   "techniques": "pixel → card+counter ريال → receipt مصاريف → card+quiz → card(human) → duologo+tag → full video",
+   "palette": "navy, navy, dark photo+paper, lav, paper, dark duo→lav, color footage",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (رجل بكاب أسود ولحية شايل كرتونين: ابدأ بتحسين الرص)",
+   "drawing_scene": null
   }
  ]
 }

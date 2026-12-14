@@ -4,7 +4,7 @@ def norm(u):
     if u.startswith('u:'): return 'unsplash:' + u[2:]
     return 'pexels:' + u
 use = collections.defaultdict(set)
-for f in sorted(glob.glob('/home/claude/hf/cfg_b5/*.py')):
+for f in sorted(glob.glob('/home/claude/hf/cfg_b5/*.py') + glob.glob('/home/claude/hf/cfg_b6/*.py')):
     s = open(f).read(); nn = re.search(r"NN = '(f\d+)'", s).group(1) + ('_v2' if '_v2' in f else '')
     for m in re.finditer(r"img='([^']+)'", s): use[norm(m.group(1))].add(nn)
     for m in re.finditer(r"vid='([^']+)'", s): use['pexels-video:' + m.group(1)].add(nn)
