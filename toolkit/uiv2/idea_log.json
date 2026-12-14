@@ -534,6 +534,42 @@
    "media": "صور 6 + فيديو 1",
    "human": "سطر 5 (رجل بكاب أسود ولحية شايل كرتونين: ابدأ بتحسين الرص)",
    "drawing_scene": null
+  },
+  {
+   "video": "f37",
+   "date": "2026-12-14",
+   "idea": "يوميات هدية — رسالة طلب هدية تنكتب، ساعة انتظار فوق فان على الطريق، فيديو كرتون متضرر عند الباب، قطع كرتون ممزقة، وتاق القوة",
+   "metaphor": "يوميات هدية: من الطلب للانتظار للصدمة عند الباب",
+   "opening": "رسالة «طلب هدية» تنكتب حرف حرف تحت صورة كرتون جنب نبتة",
+   "techniques": "chat(photo) → card+clock انتظار → card+stamp(video) → full duo ممزق → card(human) → duologo+tag → full photo",
+   "palette": "white chat, purple, black, dark duo, lav, dark duo→lav, color photo",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 5 (رجل بلحية وجاكيت أسود شايل كرتون عند البوابة)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f47",
+   "date": "2026-12-14",
+   "idea": "مقابلة صاحب المستودع — بطاقة «سؤال مهم» تنقلب، مؤشر الوزن فوق الكرتون، شاشة منقسمة «تخاف/ترص»، عدّاد المساحة المستغلة، وفيديو رفوف الكراتين",
+   "metaphor": "مقابلة سريعة مع صاحب المستودع: أسئلة تنكشف إجاباتها بالأرقام",
+   "opening": "بطاقة «سؤال/مهم» تنقلب على لافندر",
+   "techniques": "tag سؤال → card+gauge وزن → split تخاف/ترص → card+counter % → card(human) → duologo+strip → full video",
+   "palette": "lav, navy, black, paper, lav, dark duo→navy, gray footage",
+   "media": "صور 7 + فيديو 1",
+   "human": "سطر 5 (رجل بكاب بني شايل كرتون بالشارع)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f57",
+   "date": "2026-12-14",
+   "idea": "ميزان المقارنة — عدسة على غرفة كراتين (فيديو)، شاشة منقسمة كرتون/مرتجع، فاتورة المرتجع، عدّاد التكلفة، وسؤال أخير للمشاهد",
+   "metaphor": "ميزان المقارنة: سعر الكرتون مقابل فاتورة المرتجع",
+   "opening": "دائرة عدسة تنفتح على لقطة فيديو غرفة كراتين بشمس الشباك على أسود",
+   "techniques": "iris(video) → split كرتون/مرتجع → receipt مرتجع → card+counter ريال → card(human) → duologo+tag → card+quiz",
+   "palette": "black, navy, dark photo+paper, purple, paper, dark duo→lav, lav",
+   "media": "صور 7 + فيديو 1",
+   "human": "سطر 5 (شخص شايل كرتون كبير يغطيه — تبان الرجلين بس)",
+   "drawing_scene": null
   }
  ]
 }
