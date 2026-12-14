@@ -4,6 +4,7 @@ IL = '/home/claude/uiv2/image_log.json'; DL = '/home/claude/uiv2/idea_log.json'
 il = json.load(open(IL)); dl = json.load(open(DL))
 def norm(u):
     if u.startswith('v:'): return 'pexels-video:' + u[2:]
+    if u[:1] == 'v' and u[1:].isdigit(): return 'pexels-video:' + u[1:]
     if u.startswith('u:'): return 'unsplash:' + u[2:]
     return 'pexels:' + u
 for job in sys.argv[1:]:

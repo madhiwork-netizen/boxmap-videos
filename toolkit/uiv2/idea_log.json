@@ -248,42 +248,6 @@
    "drawing_scene": null
   },
   {
-   "video": "f33",
-   "date": "2026-12-14",
-   "idea": "العميل الساكت — صندوق رسائل فاضي ما فيه شكوى، نجوم تنطفي بصمت، وشاشة منقسمة متجرك ↔ منافسك",
-   "metaphor": "العميل الساكت: لا رسالة ولا شكوى، بس يروح للمنافس",
-   "opening": "شريط صورة طولي لممر مستودع يطلع من تحت على كحلي والعنوان جنبه",
-   "techniques": "strip → card phone+stars(video) → chat(photo) → split متجرك/منافسك → sticker(human) → duologo+tag → full photo",
-   "palette": "navy, purple, off-white chat, black, purple, dark duo→lav, color photo",
-   "media": "صور 7 + فيديو 1",
-   "human": "سطر 5 (التاجر: لا تنتظر الشكوى)",
-   "drawing_scene": null
-  },
-  {
-   "video": "f43",
-   "date": "2026-12-14",
-   "idea": "مقياس ضغط الموسم — مؤشر هادي وقت الطلبات العادية، ثم بكسلات وعامل يركض، ختم «ضعيفة» على الكراتين، وعدسة على رزنامة يوم 1",
-   "metaphor": "مقياس ضغط الموسم: كل شي تمام لين يجي الضغط",
-   "opening": "مؤشر ضغط هادي (10→30%) تحت كرت صورة مستودع مرتب على لافندر",
-   "techniques": "card+gauge → pixel → full video(human) → card+stamp → iris → duologo+tag → full photo",
-   "palette": "lav, black, gray footage, black, navy, dark duo→lav, color photo",
-   "media": "صور 6 + فيديو 1",
-   "human": "سطر 3 (عامل يشيل كرتون: التجهيز يصير أسرع)",
-   "drawing_scene": null
-  },
-  {
-   "video": "f53",
-   "date": "2026-12-14",
-   "idea": "لغز السبب الغريب — بطاقة تتقلّب «سبب ← غريب»، قائمة استبعاد ✗ للسعر والجودة، والجواب: التغليف؛ نجوم تنطفي وسؤال أخير للمشاهد",
-   "metaphor": "لغز السبب الغريب: استبعاد السعر والجودة والجواب التغليف",
-   "opening": "بطاقة UI تتقلّب كلمة كلمة (سبب ← غريب) على لافندر",
-   "techniques": "tag → checks ✗ → full video duo → card(human) → card phone+stars → duologo+strip → card+quiz",
-   "palette": "lav, paper, duo, navy, purple, dark duo→navy, lav",
-   "media": "صور 6 + فيديو 1",
-   "human": "سطر 4 (المندوب يسلّم الطلب)",
-   "drawing_scene": null
-  },
-  {
    "video": "f04",
    "date": "2026-12-14",
    "idea": "ساعة البحث الضايع — ساعة تدور فوق الموظف وهو يدوّر، شريط وقت يوقف كل شوي، ثم شاشة منقسمة فوضى ↔ رف مرتب",
@@ -320,6 +284,42 @@
    "drawing_scene": null
   },
   {
+   "video": "f33",
+   "date": "2026-12-14",
+   "idea": "العميل الساكت — صندوق رسائل فاضي ما فيه شكوى، نجوم تنطفي بصمت، وشاشة منقسمة متجرك ↔ منافسك",
+   "metaphor": "العميل الساكت: لا رسالة ولا شكوى، بس يروح للمنافس",
+   "opening": "شريط صورة طولي لممر مستودع يطلع من تحت على كحلي والعنوان جنبه",
+   "techniques": "strip → card phone+stars(video) → chat(photo) → split متجرك/منافسك → sticker(human) → duologo+tag → full photo",
+   "palette": "navy, purple, off-white chat, black, purple, dark duo→lav, color photo",
+   "media": "صور 7 + فيديو 1",
+   "human": "سطر 5 (رجل بكاب أسود وتيشيرت أبيض شايل كراتين)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f43",
+   "date": "2026-12-14",
+   "idea": "مقياس ضغط الموسم — مؤشر هادي وقت الطلبات العادية، ثم بكسلات وعامل يركض، ختم «ضعيفة» على الكراتين، وعدسة على رزنامة يوم 1",
+   "metaphor": "مقياس ضغط الموسم: كل شي تمام لين يجي الضغط",
+   "opening": "مؤشر ضغط هادي (10→30%) تحت كرت صورة مستودع مرتب على لافندر",
+   "techniques": "card+gauge → pixel → full video(human) → card+stamp → iris → duologo+tag → full photo",
+   "palette": "lav, black, gray footage, black, navy, dark duo→lav, color photo",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 3 (عامل يشيل كرتون: التجهيز يصير أسرع)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f53",
+   "date": "2026-12-14",
+   "idea": "لغز السبب الغريب — بطاقة تتقلّب «سبب ← غريب»، قائمة استبعاد ✗ للسعر والجودة، والجواب: التغليف؛ نجوم تنطفي وسؤال أخير للمشاهد",
+   "metaphor": "لغز السبب الغريب: استبعاد السعر والجودة والجواب التغليف",
+   "opening": "بطاقة UI تتقلّب كلمة كلمة (سبب ← غريب) على لافندر",
+   "techniques": "tag → checks ✗ → full video duo → card(human) → card phone+stars → duologo+strip → card+quiz",
+   "palette": "lav, paper, duo, navy, purple, dark duo→navy, lav",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 4 (رجل بجاكيت بني يشيل كرتون الطلب عند الباب)",
+   "drawing_scene": null
+  },
+  {
    "video": "f34",
    "date": "2026-12-14",
    "idea": "تقييم التجربة الكاملة — لقطة «FRAGILE» قريبة كأنها منتج ممتاز، سعر ↔ سرعة، تفصيلة صغيرة بالنقاط، وختم «متضرر» يخرب كل شي",
@@ -328,7 +328,7 @@
    "techniques": "full video duo → split سعر/سرعة → torn → card+stamp(video) → card(human) → duologo+tag → full photo",
    "palette": "duo footage, black, lav, black, paper, dark duo→lav, color photo",
    "media": "صور 6 + فيديو 2",
-   "human": "سطر 5 (التاجر: لا تخلي جودة منتجك تتأثر)",
+   "human": "سطر 5 (رجل بلحية يشيل كرتون OFFICE في غرفة)",
    "drawing_scene": null
   },
   {
@@ -340,7 +340,7 @@
    "techniques": "iris(video) → pixel → tag تنبيه → sticker+KG(human) → checks ✗(video) → duologo+tag → full photo",
    "palette": "black, navy, lav, purple, paper, dark duo→lav, color photo",
    "media": "صور 3 + فيديو 2",
-   "human": "سطر 4 (عامل الرافعة: وزن المنتج يفرق)",
+   "human": "سطر 4 (رجل بكاب أبيض وجاكيت: وزن المنتج يفرق)",
    "drawing_scene": null
   },
   {
@@ -352,7 +352,67 @@
    "techniques": "card+timeline → tag خيارات → full photo(human) → card+gauge → pixel → duologo+tag → chat(video)",
    "palette": "paper, lav, gray photo, navy, black, dark duo→lav, off-white chat",
    "media": "صور 5 + فيديو 1",
-   "human": "سطر 3 (عامل الرافعة: المنتجات الثقيلة)",
+   "human": "سطر 3 (مندوب بتيشيرت DELIVERY شايل كرتون كبير)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f05",
+   "date": "2026-12-14",
+   "idea": "رفوف مدفوعة وفاضية — رف مهجور ينكشف بالبكسل، ختم «خطر» على الكراتين اللي تحت، مؤشر استفادة ينزل، وعدّاد كيلو للوزن اللي فوق",
+   "metaphor": "رفوف مدفوعة وفاضية: مؤشر الاستفادة ينزل لأن الكرتون اللي تحت ما يتحمل",
+   "opening": "رف مهجور فاضي ينكشف ببلوكات بكسل على أسود",
+   "techniques": "pixel → card+stamp → card+gauge ↓ → card(human) → card+counter KG → duologo+tag → full video",
+   "palette": "black, navy, paper, lav, purple, dark duo→lav, color footage",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 4 (رجل بكاب أسود يكتب على كرتون: اختيار الكرتون)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f15",
+   "date": "2026-12-14",
+   "idea": "موسم بوجهين — ختم «تخفيضات» على مستودع مليان، صندوق شكاوى ينكتب، شاشة منقسمة طلبات ↔ مرتجعات، والختام لقطة جوية للمستودعات",
+   "metaphor": "موسم بوجهين: ضغط طلبات يقابله ضغط مرتجعات",
+   "opening": "ختم «تخفيضات» ينضرب على كرت صورة رفوف مليانة على لافندر",
+   "techniques": "card+stamp → chat(video) → split طلبات/مرتجعات → torn+ring → sticker(human) → duologo+tag → full aerial video",
+   "palette": "lav, off-white chat, black, lav, purple, dark duo→lav, color aerial",
+   "media": "صور 5 + فيديو 2",
+   "human": "سطر 5 (عامل بطاقية زرقاء يمسح الباركود: جهّز من البداية)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f25",
+   "date": "2026-12-14",
+   "idea": "فاتورة التوسع — مبنى مستودع كبير بالنقاط، إيصال مصاريف (موظفين/مساحة/مخزون)، سؤال «هل تحتاجها؟»، وعدّاد مبيعات يرتفع بالنهاية",
+   "metaphor": "فاتورة التوسع: كل توسع يجيب مصاريف، والحل كفاءة التخزين",
+   "opening": "واجهة مستودع ضخم بنقاط هالفتون تنكشف بالبكسل مع شريط صورة ملوّن",
+   "techniques": "pixel → receipt → card+quiz → card(human) → full video → duologo → card+counter %",
+   "palette": "lav, dark photo+paper, lav, paper, color footage, dark duo, navy",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 4 (المسؤول يراجع كفاءة التخزين على التابلت)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f35",
+   "date": "2026-12-14",
+   "idea": "سباق التجربة — نفس السعر ونفس الجودة، والفرق في لحظة الاستلام: شارة «تم التسليم» وقائمة صح للتغليف",
+   "metaphor": "سباق التجربة: المنافس يكسب بلحظة الاستلام مو بالمنتج",
+   "opening": "صورة صناديق تخزين بحافة ممزقة ودائرة يدوية على لافندر",
+   "techniques": "torn+ring → sticker(human) → tag الفرق → card+status → checks → duologo+tag → full video",
+   "palette": "lav, purple, lav, navy, paper, dark duo→lav, color footage",
+   "media": "صور 5 + فيديو 1",
+   "human": "سطر 2 (رجل بنظارة وكاب يكتب الطلبات على المكتب)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f45",
+   "date": "2026-12-14",
+   "idea": "تقرير مفتش — كاميرا REC على كومة طبليات عشوائية، قائمة ✗ (مايلة/فوقها/على الطرف)، تنبيه «صداع»، وختم «ضغط»",
+   "metaphor": "تقرير مفتش التكديس: كل خطأ ينسجّل بعلامة ✗",
+   "opening": "إطار كاميرا REC بزوايا بيضاء وفلاش فوق صورة طبليات مكدسة بعشوائية",
+   "techniques": "full+REC+flash → checks ✗ → tag صداع → card+stamp → card(human) → duologo+tag → full video",
+   "palette": "color photo, paper, lav, navy, lav, dark duo→lav, color photo",
+   "media": "صور 5 + فيديو 1",
+   "human": "سطر 5 (رجل بسماعات وسترة بين رفوف الكراتين)",
    "drawing_scene": null
   }
  ]
