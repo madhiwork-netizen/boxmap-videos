@@ -38,3 +38,16 @@ def check_cfg(path):
         lp = L.get(k)
         if lp is not None and lp > p - 11 and lp != p: bad.append(('too-soon', k, ORDER[lp] if lp >= 0 else 'pre'))
     return NN, bad
+def session_check(path, span=15):
+    """صور قريبة الرقم (نفس جلسة التصوير غالبًا) ظهرت خلال آخر 10 منشورات"""
+    import re
+    g = {}; exec(open(path).read(), g); p = pos(g['NN'])
+    d = json.load(open('/home/claude/uiv2/image_log.json'))
+    recent = [(x['id'], x['video']) for x in d['images'] if 0 <= p - pos(x['video']) - 1 < 10 and pos(x['video']) != p]
+    s = open(path).read(); ids = set(re.findall(r"img='(\d+)'", s)) | set(re.findall(r"vid='(\d+)'", s))
+    out = []
+    for i in ids:
+        for rid, rv in recent:
+            n = rid.split(':')[-1]
+            if n.isdigit() and abs(int(n) - int(i)) <= span: out.append((i, rid, rv))
+    return g['NN'], out
