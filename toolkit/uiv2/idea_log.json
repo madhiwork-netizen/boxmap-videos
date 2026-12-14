@@ -66,6 +66,72 @@
    "palette": "lav, black, navy, paper, gray footage, purple, lav",
    "media": "صور 7 + فيديو 1",
    "human": "سطر 6 (عامل يرص كراتين ثقيلة)"
+  },
+  {
+   "video": "f02",
+   "date": "2026-12-14",
+   "idea": "رزنامة الإيجار — أيام الشهر تتقلّب لين يوم 1 وتجي نفس الفاتورة كل مرة، والحل كراتين ترتفع بدل ما تنفرش على الأرض",
+   "metaphor": "رزنامة الإيجار: الأيام تتقلّب لـ 1 وكل شهر نفس الفاتورة، وكراتين تنتقل من الأرض لفوق",
+   "opening": "رزنامة تقلّب الأيام 28→1 فوق كرت صورة رجل يكتب فاتورة",
+   "techniques": "card+calflip(human) → strip → torn+ring → icons(css) → stackviz morph → logo(css)+tag → full video",
+   "palette": "paper, navy, lav, lav, purple, lav→purple, gray footage",
+   "media": "صور 3 + فيديو 1",
+   "human": "سطر 1 (رجل يكتب فاتورة على المكتب)"
+  },
+  {
+   "video": "f12",
+   "date": "2026-12-14",
+   "idea": "جبل الجليد — الفاتورة طافية فوق السطح والخسائر الحقيقية تحت الماي، ونكشفها وحدة وحدة",
+   "metaphor": "جبل الجليد: الفاتورة فوق الماي والخسائر المخفية تحت",
+   "opening": "كرت فاتورة يطفو فوق سطح ماي كحلي وتطلع أيقونات تحت الموج",
+   "techniques": "water → dmg broken+stamp(css) → full duo photo → outline «؟»(human) → press crush(css) → logo(css)+dmg safe → full video",
+   "palette": "lav/navy split, black, duo, lav, paper css, lav→purple, gray footage",
+   "media": "صور 3 + فيديو 1",
+   "human": "سطر 4 (العميل اللي يقرر)"
+  },
+  {
+   "video": "f22",
+   "date": "2026-12-14",
+   "idea": "النسخة المكررة ×2 — قائمة مراحل الطلب تنشطب، ثم كل شي يتكرر: تكلفة ثانية، شحنة ثانية، كرتون ثاني",
+   "metaphor": "النسخة المكررة ×2: كل تكلفة تنعاد مرتين",
+   "opening": "قائمة مراحل بعلامات صح (اشتريت/دفعت/جهزت) فوق كرتون مرسوم",
+   "techniques": "checks → full video center → card+counter → full photo(human) → twin ×2(css) → press(css)+duologo → full color",
+   "palette": "paper, gray footage, navy, gray photo, paper, navy→dark duo, color photo",
+   "media": "صور 4 + فيديو 1",
+   "human": "سطر 4 (مندوب بالفان يرسل البديل)"
+  },
+  {
+   "video": "f32",
+   "date": "2026-12-14",
+   "idea": "الكاميرا شغالة REC — العميل يصوّر وينزل، فإطار تصوير وفلاش ومشاهدات تزيد، وكرتون متضرر داخل شاشة الجوال",
+   "metaphor": "الكاميرا شغالة REC: كل طلب يتصوّر وينتشر بالمشاهدات",
+   "opening": "إطار كاميرا REC بزوايا بيضاء وفلاش فوق لقطة العميل ماسك جواله",
+   "techniques": "full+REC+flash(human) → card phone → dmg phone+stamp(css) → strip → card+counter views → duologo+tag → full video",
+   "palette": "color photo, purple, navy, black, lav, dark duo→lav, color footage",
+   "media": "صور 5 + فيديو 1",
+   "human": "سطر 1 (العميل يصوّر بجواله)"
+  },
+  {
+   "video": "f42",
+   "date": "2026-12-14",
+   "idea": "صندوق شكاوى الموظف — رسالة شكوى، ثم عدّة أدوات جاهزة (شريط، كتر، كرتون) تطلع وحدة وحدة",
+   "metaphor": "شكوى الموظف تتحول لعدّة أدوات جاهزة",
+   "opening": "محادثة شكوى تنكتب تحت صورة رف كراتين",
+   "techniques": "chat(photo) → full video(human) → dmg crack(css) → card → torn+ring → logo(css)+tag → icons(css)",
+   "palette": "off-white chat, color footage, navy css, lav, paper, lav→purple, purple",
+   "media": "صور 3 + فيديو 1",
+   "human": "سطر 2 (موظف يرتب الكراتين في الرف)"
+  },
+  {
+   "video": "f52",
+   "date": "2026-12-14",
+   "idea": "لعبة خيارين A أو B — تتمدد على الأرض ولا ترتفع لفوق، أوزان تنزل على الكرتون، والسؤال الأخير للمشاهد",
+   "metaphor": "لعبة خيارين A/B: الأرض مقابل الارتفاع",
+   "opening": "صورة مستودع صغير مظلم تنكشف ببلوكات بكسل على لافندر",
+   "techniques": "pixel → full video aerial → sticker+boxes(human) → iris → press(css) → logo(css)+stackviz tall → stackviz A/B",
+   "palette": "lav, gray aerial, purple, black, navy, lav→purple, lav",
+   "media": "صور 3 + فيديو 1",
+   "human": "سطر 3 (عامل واقف عند الرفوف العالية)"
   }
  ]
 }

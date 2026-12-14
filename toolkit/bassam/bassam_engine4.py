@@ -110,7 +110,7 @@ def make_clip(key, vid, w_, h_, ss, dur, g, fx=.5, fy=.5, rate=1.0, zoom=1.0):
     cx = int(min(max(fx * vw - cw / 2, 0), vw - cw)); cy = int(min(max(fy * vh - ch / 2, 0), vh - ch))
     out = f'{PROJ}/assets/vid/{key}.mp4'
     vf = f"crop={cw}:{ch}:{cx}:{cy},scale={w_}:{h_}:flags=lanczos,setpts={1/rate:.4f}*PTS,fps=30,{LUT[g]}"
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(ss), '-t', f'{dur*rate:.2f}', '-i', src, '-vf', vf, '-an', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-movflags', '+faststart', out], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(ss), '-t', f'{dur*rate:.2f}', '-i', src, '-vf', vf, '-an', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-movflags', '+faststart', out], check=True)
     return f'assets/vid/{key}.mp4'
 
 H_ = []; J = []; VIDS = []; USED = []
@@ -314,9 +314,10 @@ def T_chat(S, X, sid, t0, t1):
     for n, m in enumerate(ch):
         if m[0] == 's':
             parts.append(f'<div class="cl" id="cl{sid}_{n}" style="top:{y}px">{X.get("label", "")}</div>')
-            parts.append(block(m[1], 50, P, f'right:160px;top:{y+38}px;text-align:right;max-width:740px;line-height:1.3', S['key'], typed=True))
+            fs_ = X.get('size', 50)
+            parts.append(block(m[1], fs_, P, f'right:150px;top:{y+38}px;text-align:right;max-width:780px;line-height:1.3', S['key'], typed=True))
             tl(f'tl.fromTo("#cl{sid}_{n}",{{opacity:0}},{{opacity:1,duration:.15}},{max(wt(m[1][0])-0.15, t0):.3f});')
-            rows = nrows(m[1], 50, 740); y += 40 + 66 * rows + 60
+            rows = nrows(m[1], X.get('size', 50), 780); y += 40 + int(1.32 * X.get('size', 50)) * rows + 60
         else:
             parts.append(f'<div class="cq" id="cq{sid}_{n}" style="top:{y}px">{m[1]}</div>')
             tl(f'tl.fromTo("#cq{sid}_{n}",{{clipPath:"inset(0 0 0 100%)"}},{{clipPath:"inset(0 0 0 0%)",duration:.35,ease:"none"}},{wt(ch[n-1][1][-1])+0.25:.3f});')
@@ -328,6 +329,14 @@ def T_full(S, X, sid, t0, t1):
     m = X['m']; mode = X.get('mode', 'gray'); zone = X.get('zone', 'top')
     med = media_any(f'fu{sid}', m, 1188, 2112, mode, t0, t1, track())
     over = '<div class="shade"></div>' if zone == 'top' else '<div class="dim"></div>'
+    if X.get('rec'):
+        over += ('<div class="recui"><i class="cn" style="left:60px;top:200px;border-width:8px 0 0 8px"></i><i class="cn" style="right:60px;top:200px;border-width:8px 8px 0 0"></i>'
+                 '<i class="cn" style="left:60px;bottom:330px;border-width:0 0 8px 8px"></i><i class="cn" style="right:60px;bottom:330px;border-width:0 8px 8px 0"></i>'
+                 f'<div class="rdt" style="left:90px;bottom:390px"><b id="rb{sid}"></b>REC</div></div><div class="flash" id="fl{sid}"></div>')
+        tl(f'tl.to("#rb{sid}",{{opacity:.15,duration:.3,repeat:{int((t1-t0)/0.6)},yoyo:true,ease:"steps(1)"}},{t0:.3f});')
+        if X.get('flash_at') is not None:
+            tf = wt(X['flash_at'])
+            tl(f'tl.fromTo("#fl{sid}",{{opacity:.9}},{{opacity:0,duration:.35,ease:"power2.out"}},{tf:.3f});')
     H_.append(f'<div class="scn" id="{sid}" style="background:#222"><div class="fb" id="fb{sid}">{med}</div>{over}'
               + texts(X, S['key'], zone, X.get('tbg', 'navy'), shd=True) + '</div>')
     show(f'#{sid}', t0, t1)
@@ -401,13 +410,17 @@ def T_pixel(S, X, sid, t0, t1):
 
 LET = [(2, 292), (334, 712), (712, 1023), (1056, 1409), (1435, 1766), (1792, 2075)]
 def T_logo(S, X, sid, t0, t1):
-    mp, mst, (mw, mh) = person_cut(X['m'], f'c{sid}')
-    w_ = X.get('man_w', 723); top = X.get('man_top', 700)
+    if X.get('m'):
+        mp, mst, (mw, mh) = person_cut(X['m'], f'c{sid}'); w_ = X.get('man_w', 723); top = X.get('man_top', 700)
+        vis = f'<img class="ab" id="mm{sid}" src="{mp}" style="left:{548-w_/2:.0f}px;top:{top}px;width:{w_}px">'
+    else:
+        w_ = 0; top = 0
+        vis = f'<div class="ab" id="mm{sid}" style="left:0;top:0;width:1080px;height:1920px">' + cart(f'lg{sid}a', 230, 1180, 330) + cart(f'lg{sid}b', 520, 1180, 330, shade=1) + cart(f'lg{sid}c', 375, 930, 330) + '</div>'
     LW = 857; sc = LW / 2078; lh = 506 * sc
     parts = ''.join(f'<i class="lt" id="lt{sid}_{j}" style="clip-path:inset(0 {LW-(bb+2)*sc:.1f}px {lh-300*sc:.1f}px {max(0,aa-2)*sc:.1f}px)"></i>' for j, (aa, bb) in enumerate(LET))
     parts += f'<i class="lt" id="lt{sid}_ar" style="clip-path:inset({300*sc:.1f}px 0 0 0)"></i>'
     H_.append(f'<div class="scn" id="{sid}" style="background:{LAV}"><div class="ab" id="pb{sid}" style="inset:0;background:{P2};opacity:0">{grid("g gp")}</div>'
-              f'<img class="ab" id="mm{sid}" src="{mp}" style="left:{548-w_/2:.0f}px;top:{top}px;width:{w_}px">'
+              + vis +
               f'<div class="lrv" style="left:112px;top:340px;width:{LW}px;height:{lh:.0f}px">{parts}</div>'
               + block(X.get('small', []), 34, INK, 'right:110px;top:585px;text-align:right;max-width:860px', S['key'], cls='asm') + '</div>')
     show(f'#{sid}', t0, t1)
@@ -500,6 +513,9 @@ def T_card(S, X, sid, t0, t1):
         ty = cy + chh + 70
         marks = ''.join(f'<span class="pz" id="pz{sid}_{j}" style="left:{(wt(pi)-t0)/(t1-t0)*100:.1f}%"><i></i><i></i></span>' for j, pi in enumerate(w['pauses']))
         wid = f'<div class="tline" style="top:{ty}px"><div class="ttr"><i id="tf{sid}"></i></div>{marks}<b id="th{sid}"></b></div>'
+    elif kind == 'calflip':
+        bx, by = w.get('pos', (cx + cw - 250, cy + chh - 170))
+        wid = f'<div class="calb" id="cb{sid}" style="left:{bx}px;top:{by}px"><div class="ch"></div>' + steps_html(f'cf{sid}', w['days'], 'cn', '') + '</div>'
     elif kind == 'quiz':
         qy = cy + chh + 50
         wid = ''.join(f'<div class="qopt" id="qo{sid}_{j}" style="top:{qy}px;{"right:150px" if j==0 else "left:150px"}">{t}</div>' for j, t in enumerate(w['opts']))
@@ -547,6 +563,14 @@ def T_card(S, X, sid, t0, t1):
             tl(f'tl.fromTo("#th{sid}",{{left:"{pa:.1f}%"}},{{left:"{pb:.1f}%",duration:{run:.2f},ease:"none"}},{a_ if j==0 else a_+ (b_-a_)*0.45:.3f});')
         for j, pi in enumerate(w['pauses']):
             tl(f'tl.fromTo("#pz{sid}_{j}",{{scale:0,opacity:0}},{{scale:1,opacity:1,duration:.2,ease:"back.out(2)"}},{wt(pi)-0.05:.3f});')
+    elif kind == 'calflip':
+        ta = t0 + 0.35; tl(f'tl.fromTo("#cb{sid}",{{scale:.4,opacity:0,rotation:-8}},{{scale:1,opacity:1,rotation:4,duration:.35,ease:"back.out(2)"}},{ta-0.1:.3f});')
+        n_ = len(w['days']); tend = wt(w['at']) - 0.05
+        for j in range(n_):
+            t = ta + (tend - ta) * j / max(n_ - 1, 1)
+            tl(f'tl.set("#cf{sid}_{j}",{{opacity:1}},{t:.3f});')
+            if j + 1 < n_: tl(f'tl.set("#cf{sid}_{j}",{{opacity:0}},{ta + (tend - ta) * (j + 1) / max(n_ - 1, 1):.3f});')
+        tl(f'tl.fromTo("#cb{sid}",{{scale:1.15}},{{scale:1,duration:.3,ease:"back.out(3)"}},{tend:.3f});')
     elif kind == 'quiz':
         for j in range(len(w['opts'])): tl(f'tl.fromTo("#qo{sid}_{j}",{{y:60,opacity:0}},{{y:0,opacity:1,duration:.3,ease:"back.out(1.7)"}},{wt(w["at"])-0.1+j*0.12:.3f});')
         tl(f'tl.fromTo("#qb{sid}",{{scaleX:1}},{{scaleX:0,duration:{t1-wt(w["at"]):.2f},ease:"none"}},{wt(w["at"]):.3f});')
@@ -604,18 +628,165 @@ def T_receipt(S, X, sid, t0, t1):
 
 def T_checks(S, X, sid, t0, t1):
     bg = X.get('bg', 'paper'); _, _, cb, cs = BGS[bg]
-    med = media_any(f'ck{sid}', X['m'], 696, 476, X.get('mode', 'gray'), t0, t1, track())
+    med = media_any(f'ck{sid}', X['m'], 696, 476, X.get('mode', 'gray'), t0, t1, track()) if X.get('m') else None
     rows_h = ''; y = 900
     for j, idx in enumerate(X['rows']):
+        mk = '<b id="tk%s_%d" style="border:none;transform:scale(0)"><svg viewBox="0 0 40 40" style="position:absolute;left:-14px;top:4px;width:56px;height:56px"><path d="M8,8 L32,32 M32,8 L8,32" stroke="#FF4D5E" stroke-width="7" stroke-linecap="round"/></svg></b>' % (sid, j) if X.get('cross') else f'<b id="tk{sid}_{j}"></b>'
         rows_h += (f'<div class="chk" id="cx{sid}_{j}" style="top:{y+j*125}px"><i class="bx"><b id="tk{sid}_{j}"></b></i></div>'
                    + block(idx, 76, INK, f'right:270px;top:{y+j*125-12}px;text-align:right;white-space:nowrap', S['key']))
-    H_.append(scn_open(sid, bg) + f'<div class="card" id="cd{sid}" style="left:180px;top:330px;width:720px;height:500px;transform:rotate(1.5deg)"><div class="fill">{med}</div></div>'
+    top_ = (f'<div class="card" id="cd{sid}" style="left:180px;top:330px;width:720px;height:500px;transform:rotate(1.5deg)"><div class="fill">{med}</div></div>' if med else cart(f'cd{sid}', 330, 300, 420))
+    H_.append(scn_open(sid, bg) + top_
               + rows_h + block(X.get('big', []), fit(X.get('big', []), 150, 740, S['key']), P, 'right:178px;top:1300px;text-align:right;white-space:nowrap', S['key']) + '</div>')
     show(f'#{sid}', t0, t1)
     tl(f'tl.fromTo("#cd{sid}",{{y:-80,opacity:0}},{{y:0,opacity:1,duration:.4,ease:"power3.out"}},{t0:.3f});')
     for j, idx in enumerate(X['rows']):
         tl(f'tl.fromTo("#cx{sid}_{j}",{{scale:0}},{{scale:1,duration:.2,ease:"back.out(2)"}},{wt(idx[0])-0.2:.3f});')
         tl(f'tl.fromTo("#tk{sid}_{j}",{{scale:0}},{{scale:1,duration:.18,ease:"back.out(3)"}},{wt(idx[-1])+0.1:.3f});')
+
+
+# ================= تقنيات الدفعة 2 (رسومات بدون صور) =================
+def carton_svg(cid, crack=False, tape=True, shade=0):
+    f, sd, tp = [('#C99D6B', '#A97F50', '#DDB887'), ('#BE915F', '#9C7446', '#D4AE7C')][shade]
+    h = (f'<svg viewBox="0 0 300 270"><polygon points="20,90 220,90 220,260 20,260" fill="{f}"/>'
+         f'<polygon points="220,90 285,55 285,220 220,260" fill="{sd}"/>'
+         f'<polygon points="20,90 85,55 285,55 220,90" fill="{tp}"/>'
+         f'<line x1="52" y1="72" x2="252" y2="72" stroke="#B08458" stroke-width="3"/>')
+    if tape: h += '<polygon class="tapeL" points="140,90 160,90 225,55 205,55"/><rect class="tapeL" x="140" y="90" width="20" height="58"/>'
+    h += '<rect x="34" y="200" width="56" height="34" rx="3" fill="#fff" opacity=".85"/>'
+    if crack: h += f'<path class="crk" id="ck{cid}" d="M60,95 L88,140 L72,170 L110,205 L96,258 M220,120 L250,150 L238,185 L268,205"/>'
+    return h + '</svg>'
+def cart(cid, x, y, w, crack=False, tape=True, shade=0, extra=''):
+    return f'<div class="cart" id="{cid}" style="left:{x}px;top:{y}px;width:{w}px;height:{w*0.9:.0f}px;{extra}">{carton_svg(cid, crack, tape, shade)}</div>'
+
+def T_stackviz(S, X, sid, t0, t1):
+    """كراتين مرسومة: floor = منفرشة على الأرض، tall = مرصوصة لفوق، morph = تتحول من الأرض لفوق عند at2، both = خيارين A/B"""
+    bg = X.get('bg', 'purple'); mode = X.get('mode', 'morph'); fy = 1440; cw = 215; ch = cw * 0.9 * 0.82
+    H = scn_open(sid, bg) + f'<i class="floorln" style="top:{fy}px"></i>'
+    n = 5; ids = [f'cv{sid}_{j}' for j in range(n)]
+    floor_pos = [(90 + j * 150 - (j % 2) * 10, fy - cw * 0.9 + 8) for j in range(n)]
+    floor_pos = [(40 + j * 200, fy - cw * 0.9 + 6) for j in range(n)]
+    tall_pos = [(430 - (j % 2) * 8, fy - cw * 0.9 + 6 - j * ch) for j in range(n)]
+    if mode == 'both':
+        floor_pos = [(40 + j * 160, fy - cw * 0.9 + 6) for j in range(3)]
+        tall_pos = [(760, fy - cw * 0.9 + 6 - j * ch) for j in range(3)]
+        for j, (x, y) in enumerate(floor_pos): H += cart(f'cvA{sid}_{j}', x, y, 150 if False else cw, shade=j % 2)
+        for j, (x, y) in enumerate(tall_pos): H += cart(f'cvB{sid}_{j}', x, y, cw, shade=j % 2)
+        H += f'<div class="abl" id="ab{sid}a" style="left:{300-60}px;top:{fy+40}px">A</div><div class="abl" id="ab{sid}b" style="left:{867-60}px;top:{fy+40}px">B</div>'
+    else:
+        start = tall_pos if mode == 'tall' else floor_pos
+        for j, (x, y) in enumerate(start): H += cart(ids[j], x, y, cw, shade=j % 2)
+        if mode != 'floor': H += f'<i class="ruler" id="ru{sid}" style="left:{720}px;top:{fy - n*ch - cw*0.15:.0f}px;height:{n*ch + cw*0.15:.0f}px;transform:scaleY(0)"></i>'
+    H += texts(X, S['key'], X.get('zone', 'top'), bg) + '</div>'
+    H_.append(H); show(f'#{sid}', t0, t1)
+    if mode == 'both':
+        for j in range(3):
+            tl(f'tl.fromTo("#cvA{sid}_{j}",{{y:-300,opacity:0}},{{y:0,opacity:1,duration:.35,ease:"bounce.out"}},{t0+0.15+j*0.12:.3f});')
+            tl(f'tl.fromTo("#cvB{sid}_{j}",{{y:-300,opacity:0}},{{y:0,opacity:1,duration:.35,ease:"bounce.out"}},{wt(X["at2"])-0.1+j*0.12:.3f});')
+        tl(f'tl.fromTo("#ab{sid}a",{{scale:0,opacity:0}},{{scale:1,opacity:1,duration:.3,ease:"back.out(2)"}},{t0+0.5:.3f});')
+        tl(f'tl.fromTo("#ab{sid}b",{{scale:0,opacity:0}},{{scale:1,opacity:1,duration:.3,ease:"back.out(2)"}},{wt(X["at2"])+0.3:.3f});')
+        return
+    if mode == 'tall':
+        for j in range(n): tl(f'tl.fromTo("#{ids[j]}",{{y:-500,opacity:0}},{{y:0,opacity:1,duration:.3,ease:"back.out(1.4)"}},{t0+0.15+j*0.14:.3f});')
+        tl(f'tl.to("#ru{sid}",{{scaleY:1,duration:.5,ease:"power2.out"}},{t0+0.3+n*0.14:.3f});')
+        return
+    for j in range(n): tl(f'tl.fromTo("#{ids[j]}",{{y:-260,opacity:0}},{{y:0,opacity:1,duration:.32,ease:"bounce.out"}},{t0+0.1+j*0.08:.3f});')
+    if mode == 'morph':
+        tm = wt(X['at2']) - 0.1
+        for j in range(n):
+            dx = tall_pos[j][0] - floor_pos[j][0]; dy = tall_pos[j][1] - floor_pos[j][1]
+            tl(f'tl.to("#{ids[j]}",{{x:{dx:.0f},y:{dy:.0f},duration:.42,ease:"power3.inOut"}},{tm+j*0.07:.3f});')
+        tl(f'tl.to("#ru{sid}",{{scaleY:1,duration:.5,ease:"power2.out"}},{tm+0.5:.3f});')
+
+def T_dmg(S, X, sid, t0, t1):
+    """كرتون مرسوم كبير: broken = شق يرسم نفسه + ختم، safe = شريط يقفل + علامة صح، phone = داخل إطار جوال مع REC"""
+    bg = X.get('bg', 'black'); mode = X.get('mode', 'broken'); phone = X.get('phone')
+    cw = 560 if not phone else 470; cx = 540 - cw * 0.48; cy = X.get('cy', 640)
+    H = scn_open(sid, bg)
+    if phone: H += f'<div class="card phone" style="left:255px;top:{cy-110}px;width:570px;height:760px;background:#EFE9FF;transform:none"></div>'
+    H += cart(f'dm{sid}', cx, cy, cw, crack=(mode != 'safe'), tape=True)
+    if phone:
+        H += (f'<div class="recui" style="left:300px;top:{cy-70}px;right:300px;bottom:auto;height:690px;position:absolute">'
+              f'<div class="rdt" style="left:20px;top:10px"><b id="rb{sid}"></b>REC</div></div>')
+    if X.get('stamp'): H += f'<div class="stamp" id="sm{sid}" style="left:{540-260}px;top:{cy+cw*0.35:.0f}px">{X["stamp"]}</div>'
+    if mode == 'safe': H += f'<i class="tickb" id="tk{sid}" style="left:{cx+cw*0.78:.0f}px;top:{cy-40}px"></i>'
+    H += texts(X, S['key'], X.get('zone', 'top'), bg) + '</div>'
+    H_.append(H); show(f'#{sid}', t0, t1)
+    tl(f'tl.fromTo("#dm{sid}",{{scale:.6,opacity:0,rotation:-6}},{{scale:1,opacity:1,rotation:0,duration:.45,ease:"back.out(1.6)"}},{t0+0.05:.3f});')
+    if phone: tl(f'tl.to("#rb{sid}",{{opacity:.15,duration:.3,repeat:{int((t1-t0)/0.6)},yoyo:true,ease:"steps(1)"}},{t0:.3f});')
+    ta = wt(X.get('at', S['key'])) - 0.1
+    if mode != 'safe':
+        tl(f'tl.to("#ck{"dm"+sid}",{{strokeDashoffset:0,duration:.45,ease:"power2.out"}},{ta:.3f});')
+        tl(f'tl.fromTo("#dm{sid}",{{x:-14}},{{x:0,duration:.35,ease:"elastic.out(1,0.3)"}},{ta+0.1:.3f});')
+        tl(f'tl.to("#dm{sid}",{{rotation:{X.get("tilt",-5)},y:24,duration:.4,ease:"power2.out"}},{ta+0.35:.3f});')
+    else:
+        tl(f'tl.fromTo("#tk{sid}",{{scale:0,opacity:0}},{{scale:1,opacity:1,duration:.3,ease:"back.out(2)"}},{ta:.3f});')
+    if X.get('stamp'):
+        st = wt(X.get('stamp_at', S['key'])) - 0.05
+        tl(f'tl.fromTo("#sm{sid}",{{scale:2.6,opacity:0,rotation:-4}},{{scale:1,opacity:1,rotation:-12,duration:.22,ease:"power4.in"}},{st:.3f});')
+
+def T_twin(S, X, sid, t0, t1):
+    bg = X.get('bg', 'paper'); cw = 330
+    H = scn_open(sid, bg) + f'<div class="ghost2" id="gx{sid}" style="top:560px;font-size:360px">x2</div>'
+    H += cart(f'ta{sid}', 130, 1060, cw) + cart(f'tb{sid}', 610, 1060, cw, shade=1)
+    H += texts(X, S['key'], 'top', bg) + '</div>'
+    H_.append(H); show(f'#{sid}', t0, t1)
+    tl(f'tl.fromTo("#ta{sid}",{{x:-300,opacity:0}},{{x:0,opacity:1,duration:.4,ease:"power3.out"}},{t0+0.05:.3f});')
+    tb = wt(X['at2']) - 0.1
+    tl(f'tl.fromTo("#tb{sid}",{{x:300,opacity:0}},{{x:0,opacity:1,duration:.4,ease:"power3.out"}},{tb:.3f});')
+    tl(f'tl.fromTo("#gx{sid}",{{scale:1.4,opacity:0}},{{scale:1,opacity:1,duration:.4,ease:"expo.out"}},{tb+0.1:.3f});')
+
+ICONS = {
+ 'tape': '<svg viewBox="0 0 100 100"><circle cx="45" cy="50" r="34" fill="#856CF4"/><circle cx="45" cy="50" r="14" fill="#fff"/><rect x="45" y="78" width="48" height="10" rx="3" fill="#C9BCFF"/></svg>',
+ 'cutter': '<svg viewBox="0 0 100 100"><rect x="10" y="40" width="62" height="22" rx="6" fill="#1F1546" transform="rotate(-25 40 50)"/><polygon points="66,26 92,14 80,40" fill="#C9BCFF"/></svg>',
+ 'box': '<svg viewBox="0 0 100 100"><polygon points="12,34 50,18 88,34 50,50" fill="#DDB887"/><polygon points="12,34 50,50 50,90 12,74" fill="#C99D6B"/><polygon points="88,34 50,50 50,90 88,74" fill="#A97F50"/><polygon points="28,27 66,43 72,40 34,24" fill="#EBDDBE"/></svg>',
+ 'shelf': '<svg viewBox="0 0 100 100"><rect x="10" y="10" width="6" height="80" fill="#1F1546"/><rect x="84" y="10" width="6" height="80" fill="#1F1546"/><rect x="10" y="46" width="80" height="6" fill="#1F1546"/><rect x="10" y="84" width="80" height="6" fill="#1F1546"/><rect x="22" y="22" width="26" height="24" fill="#C99D6B"/><rect x="52" y="28" width="22" height="18" fill="#A97F50"/><rect x="24" y="60" width="50" height="24" fill="#C99D6B"/></svg>',
+}
+def T_icons(S, X, sid, t0, t1):
+    bg = X.get('bg', 'lav'); keys = X['icons']; H = scn_open(sid, bg)
+    xs = [125, 415, 705]
+    for j, k in enumerate(keys): H += f'<div class="icn" id="ic{sid}_{j}" style="left:{xs[j]}px;top:{X.get("iy",820)+(40 if j==1 else 0)}px">{ICONS[k]}</div>'
+    H += texts(X, S['key'], X.get('zone', 'top'), bg) + '</div>'
+    H_.append(H); show(f'#{sid}', t0, t1)
+    ats = X.get('icon_at', [None] * len(keys))
+    for j in range(len(keys)):
+        tt = wt(ats[j]) - 0.1 if ats[j] is not None else t0 + 0.2 + j * 0.25
+        tl(f'tl.fromTo("#ic{sid}_{j}",{{y:80,scale:.5,opacity:0}},{{y:0,scale:1,opacity:1,duration:.35,ease:"back.out(1.8)"}},{tt:.3f});')
+
+def T_water(S, X, sid, t0, t1):
+    """جبل جليد: كرت الفاتورة فوق السطح، والكلام تحت الماي"""
+    wl = X.get('wl', 1060); bg = 'lav'
+    med = media_any(f'wa{sid}', X['m'], 600, 420, X.get('mode', 'color'), t0, t1, track())
+    H = (scn_open(sid, bg) + f'<div class="card" id="wc{sid}" style="left:240px;top:{wl-500}px;width:600px;height:420px;transform:rotate(-2deg)"><div class="fill">{med}</div></div>'
+         f'<div class="water" id="ww{sid}" style="top:{wl}px"><svg viewBox="0 0 1080 40" preserveAspectRatio="none"><path d="M0,20 Q67,0 135,20 T270,20 T405,20 T540,20 T675,20 T810,20 T945,20 T1080,20 V40 H0 Z" fill="#1F1546"/></svg></div>')
+    hid = X.get('hidden', 3)
+    for j in range(hid): H += f'<div class="icn" id="hw{sid}_{j}" style="left:{150+j*290}px;top:{wl+110}px;width:200px;height:200px;background:rgba(255,255,255,.08);box-shadow:none">{ICONS[["box","tape","shelf"][j%3]]}</div>'
+    X2 = dict(X); X2['ybot'] = wl + 380
+    H += block(X.get('small', []), 34, INK, f'right:90px;top:{wl-560}px;text-align:right;max-width:860px', S['key'])
+    H += block(X['big'], fit(X['big'], 150, 860, S['key']), '#fff', f'right:90px;top:{wl+360}px;text-align:right;white-space:nowrap', S['key'])
+    H += block(X.get('small2', []), 34, '#fff', f'right:94px;top:{wl+560}px;text-align:right;max-width:860px', S['key']) + '</div>'
+    H_.append(H); show(f'#{sid}', t0, t1)
+    tl(f'tl.fromTo("#wc{sid}",{{y:-120,opacity:0}},{{y:0,opacity:1,duration:.45,ease:"back.out(1.4)"}},{t0+0.05:.3f});')
+    tl(f'tl.fromTo("#ww{sid}",{{y:400}},{{y:0,duration:.5,ease:"power3.out"}},{t0+0.1:.3f});')
+    tl(f'tl.to("#wc{sid}",{{y:-10,duration:.9,repeat:{int((t1-t0)/0.9)},yoyo:true,ease:"sine.inOut"}},{t0+0.6:.3f});')
+    for j in range(hid): tl(f'tl.fromTo("#hw{sid}_{j}",{{opacity:0,y:40}},{{opacity:.9,y:0,duration:.4}},{wt(X.get("hide_at", S["key"]))+j*0.15:.3f});')
+
+def T_press(S, X, sid, t0, t1):
+    bg = X.get('bg', 'navy'); cw = 420; cx = 330; cy = 1030
+    H = scn_open(sid, bg) + f'<i class="floorln" style="top:{cy+cw*0.9-4:.0f}px;background:rgba(255,255,255,.25)"></i>' + cart(f'pc{sid}', cx, cy, cw, crack=bool(X.get('crush')))
+    wts = X.get('weights', ['30KG', '30KG', '20KG'])
+    for j, w in enumerate(wts): H += f'<div class="wt" id="pw{sid}_{j}" style="left:{cx+cw*0.42-110:.0f}px;top:{cy-14-(j+1)*112}px">{w}</div>'
+    H += texts(X, S['key'], 'top', bg) + '</div>'
+    H_.append(H); show(f'#{sid}', t0, t1)
+    tl(f'tl.fromTo("#pc{sid}",{{scale:.7,opacity:0}},{{scale:1,opacity:1,duration:.35,ease:"back.out(1.6)"}},{t0+0.05:.3f});')
+    ts = X.get('w_at'); ts = [wt(i) - 0.1 for i in ts] if ts else [t0 + 0.5 + j * 0.45 for j in range(len(wts))]
+    for j, tt in enumerate(ts):
+        tl(f'tl.fromTo("#pw{sid}_{j}",{{y:-700,opacity:0}},{{y:0,opacity:1,duration:.32,ease:"power2.in"}},{tt:.3f});')
+        tl(f'tl.fromTo("#pc{sid}",{{scaleY:.96}},{{scaleY:1,duration:.3,ease:"elastic.out(1,0.4)",transformOrigin:"50% 100%"}},{tt+0.32:.3f});')
+    if X.get('crush'):
+        tc = ts[-1] + 0.4
+        tl(f'tl.to("#pc{sid}",{{scaleY:.62,skewX:-6,duration:.3,ease:"power3.in",transformOrigin:"50% 100%"}},{tc:.3f});')
+        tl(f'tl.to("#ckpc{sid}",{{strokeDashoffset:0,duration:.3}},{tc:.3f});')
+        for j in range(len(wts)): tl(f'tl.to("#pw{sid}_{j}",{{y:{cw*0.9*0.38:.0f},rotation:{[-8,6,-12][j%3]},duration:.3,ease:"power3.in"}},{tc:.3f});')
 
 TECH = {k[2:]: v for k, v in list(globals().items()) if k.startswith('T_')}
 
