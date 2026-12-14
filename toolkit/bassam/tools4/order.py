@@ -6,7 +6,7 @@ for b in range(1, 11):
     for g in range(0, 6):
         n = g * 10 + b
         F.append(f'f{n:02d}')
-ORDER = OLD + F
+ORDER = OLD + F + ['o33', 'o34']
 def pos(v):
     v = str(v).replace('_v2', '').replace('_v3', '')
     return ORDER.index(v) if v in ORDER else -1

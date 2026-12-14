@@ -3820,6 +3820,141 @@
    "reused": true,
    "reused_last": "f47",
    "gap_posts": 18
+  },
+  {
+   "id": "unsplash:1782405183431-893f08e24b1a",
+   "video": "o33",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f42_v2",
+   "gap_posts": 49
+  },
+  {
+   "id": "pexels:7217922",
+   "video": "o33",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f19",
+   "gap_posts": 10
+  },
+  {
+   "id": "pexels:7363092",
+   "video": "o33",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f09",
+   "gap_posts": 11
+  },
+  {
+   "id": "pexels:11781094",
+   "video": "o33",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f48",
+   "gap_posts": 13
+  },
+  {
+   "id": "pexels:7111490",
+   "video": "o33",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f57",
+   "gap_posts": 18
+  },
+  {
+   "id": "pexels-video:6169615",
+   "video": "o33",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f33",
+   "gap_posts": 44
+  },
+  {
+   "id": "pexels:7363116",
+   "video": "o33",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f57",
+   "gap_posts": 18
+  },
+  {
+   "id": "pexels-video:7464140",
+   "video": "o33",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f31",
+   "gap_posts": 56
+  },
+  {
+   "id": "unsplash:1782405183299-f177ddb3f437",
+   "video": "o34",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f09",
+   "gap_posts": 12
+  },
+  {
+   "id": "pexels-video:6169987",
+   "video": "o34",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f28",
+   "gap_posts": 16
+  },
+  {
+   "id": "pexels:4483610",
+   "video": "o34",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "pre35",
+   "reused_from_pre35": true
+  },
+  {
+   "id": "pexels:7203701",
+   "video": "o34",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f47",
+   "gap_posts": 20
+  },
+  {
+   "id": "pexels:12354555",
+   "video": "o34",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f09",
+   "gap_posts": 12
+  },
+  {
+   "id": "pexels:29454378",
+   "video": "o34",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f18",
+   "gap_posts": 17
+  },
+  {
+   "id": "pexels:4487517",
+   "video": "o34",
+   "use": "مشهد/غلاف",
+   "note": "بسام v4 — قرار 14 ديسمبر (صور حقيقية فقط)",
+   "reused": true,
+   "reused_last": "f28",
+   "gap_posts": 16
   }
  ],
  "used_before_rule": [

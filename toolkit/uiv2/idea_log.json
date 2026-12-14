@@ -786,6 +786,30 @@
    "media": "صور 6 + فيديو 1",
    "human": "سطر 5 (عامل بطاقية زرقاء يمسح الباركود)",
    "drawing_scene": null
+  },
+  {
+   "video": "o33",
+   "date": "2026-12-14",
+   "idea": "عدّاد المشتركين ينزل بصمت — صندوق اشتراك مفتوح، ختم «متضرر»، رسائل إلغاء هادية، فاتورة دخل سنة ضايع، وفيديو كرتون سليم بالنهاية",
+   "metaphor": "عدّاد المشتركين ينزل بصمت: كل كرتون متضرر = اشتراك ملغي",
+   "opening": "عدّاد «مشتركين» ينزل من 120 لـ100 فوق كرت صورة صندوق مفتوح على كحلي",
+   "techniques": "card+counter ↓ → card(human) → card+stamp متضرر → chat إلغاء → receipt دخل سنة → duologo(video)+strip → full video",
+   "palette": "navy, lav, black, white chat, dark photo+paper, dark duo→navy, color footage",
+   "media": "صور 5 + فيديو 2",
+   "human": "سطر 2 (رجل بلحية وجاكيت بني شايل صندوق الطلب عند الباب)",
+   "drawing_scene": null
+  },
+  {
+   "video": "o34",
+   "date": "2026-12-14",
+   "idea": "جرد آخر السنة — عدّاد خسارة البضاعة الراكدة، عدسة على رفوف المستودع، رزنامة الإيجار تقلّب 12 شهر، شاشة منقسمة مبعثرة/مرصوصة، وبطاقة «تخسر مرتين»",
+   "metaphor": "جرد آخر السنة: البضاعة الراكدة تدفع إيجار كل شهر",
+   "opening": "عدّاد «بضاعة راكدة» بالريال يطلع فوق كرت صورة غرفة مليانة كراتين على بنفسجي",
+   "techniques": "card+counter ريال → iris(video) → card+calflip 12 شهر → split مبعثرة/مرصوصة → tag مرتين → duologo → card(human)",
+   "palette": "purple, black, paper, navy, lav, dark duo, lav",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 7 (رجل بلحية وطاقية قاعد بالفان بين الكراتين: فضّي المكان)",
+   "drawing_scene": null
   }
  ]
 }
