@@ -76,7 +76,8 @@
    "techniques": "card+calflip(human) → strip → torn+ring → icons(css) → stackviz morph → logo(css)+tag → full video",
    "palette": "paper, navy, lav, lav, purple, lav→purple, gray footage",
    "media": "صور 3 + فيديو 1",
-   "human": "سطر 1 (رجل يكتب فاتورة على المكتب)"
+   "human": "سطر 1 (رجل يكتب فاتورة على المكتب)",
+   "status": "مرفوضة (رسومات) — استُبدلت بنسخة _v2"
   },
   {
    "video": "f12",
@@ -87,7 +88,8 @@
    "techniques": "water → dmg broken+stamp(css) → full duo photo → outline «؟»(human) → press crush(css) → logo(css)+dmg safe → full video",
    "palette": "lav/navy split, black, duo, lav, paper css, lav→purple, gray footage",
    "media": "صور 3 + فيديو 1",
-   "human": "سطر 4 (العميل اللي يقرر)"
+   "human": "سطر 4 (العميل اللي يقرر)",
+   "status": "مرفوضة (رسومات) — استُبدلت بنسخة _v2"
   },
   {
    "video": "f22",
@@ -98,7 +100,8 @@
    "techniques": "checks → full video center → card+counter → full photo(human) → twin ×2(css) → press(css)+duologo → full color",
    "palette": "paper, gray footage, navy, gray photo, paper, navy→dark duo, color photo",
    "media": "صور 4 + فيديو 1",
-   "human": "سطر 4 (مندوب بالفان يرسل البديل)"
+   "human": "سطر 4 (مندوب بالفان يرسل البديل)",
+   "status": "مرفوضة (رسومات) — استُبدلت بنسخة _v2"
   },
   {
    "video": "f32",
@@ -109,7 +112,8 @@
    "techniques": "full+REC+flash(human) → card phone → dmg phone+stamp(css) → strip → card+counter views → duologo+tag → full video",
    "palette": "color photo, purple, navy, black, lav, dark duo→lav, color footage",
    "media": "صور 5 + فيديو 1",
-   "human": "سطر 1 (العميل يصوّر بجواله)"
+   "human": "سطر 1 (العميل يصوّر بجواله)",
+   "status": "مرفوضة (رسومات) — استُبدلت بنسخة _v2"
   },
   {
    "video": "f42",
@@ -120,7 +124,8 @@
    "techniques": "chat(photo) → full video(human) → dmg crack(css) → card → torn+ring → logo(css)+tag → icons(css)",
    "palette": "off-white chat, color footage, navy css, lav, paper, lav→purple, purple",
    "media": "صور 3 + فيديو 1",
-   "human": "سطر 2 (موظف يرتب الكراتين في الرف)"
+   "human": "سطر 2 (موظف يرتب الكراتين في الرف)",
+   "status": "مرفوضة (رسومات) — استُبدلت بنسخة _v2"
   },
   {
    "video": "f52",
@@ -131,7 +136,80 @@
    "techniques": "pixel → full video aerial → sticker+boxes(human) → iris → press(css) → logo(css)+stackviz tall → stackviz A/B",
    "palette": "lav, gray aerial, purple, black, navy, lav→purple, lav",
    "media": "صور 3 + فيديو 1",
-   "human": "سطر 3 (عامل واقف عند الرفوف العالية)"
+   "human": "سطر 3 (عامل واقف عند الرفوف العالية)",
+   "status": "مرفوضة (رسومات) — استُبدلت بنسخة _v2"
+  },
+  {
+   "video": "f02_v2",
+   "date": "2026-12-14",
+   "idea": "رزنامة الإيجار الحقيقية — صورة رزنامة يوم 30 مدوّر والأيام تتقلّب لـ 1، فاتورة مكررة بعدّاد، مستودع فاضي تدفع عليه، والحل ارتفاع بدل الأرض (صور حقيقية فقط)",
+   "metaphor": "رزنامة الإيجار: يوم 30 → 1 ونفس المبلغ كل شهر، ثم الأرض مقابل الارتفاع",
+   "opening": "كرت صورة رزنامة حقيقية (30 مدوّر) + رزنامة UI تتقلّب 27→1 على ورق",
+   "techniques": "card+calflip → card+counter → torn+ring → full photo(human) → split floor/height(video+photo) → logo(object)+tag → full video",
+   "palette": "paper, navy, lav, gray photo, black, lav→purple, gray footage",
+   "media": "صور 6 + فيديو 2",
+   "human": "سطر 4 (عامل بالمستودع: رتّب بطريقة أذكى)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f12_v2",
+   "date": "2026-12-14",
+   "idea": "ملف الخسائر المخفية — كرتون منقّط (هالفتون) يطلع من البكسل، ساعة تدور على الوقت الضايع، ختم «مرتجع»، عدسة على كرتون العميل",
+   "metaphor": "ملف الخسائر المخفية: وقت يدور + ختم مرتجع + عميل ما يرجع",
+   "opening": "كرتون مقصوص بنقاط هالفتون ينكشف ببكسلات على لافندر مع شريط صورة",
+   "techniques": "halftone → card+clock(human) → card+stamp → iris → torn+ring → duologo+tag → full video",
+   "palette": "lav, purple, black, black, paper, dark duo→lav, color footage",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 2 (عامل متعب على الرافعة: وقت معالجة الشحنات)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f22_v2",
+   "date": "2026-12-14",
+   "idea": "إيصال الطلب يتكرر — إيصال ينطبع بخطوات الطلب، ثم كل شي ينعاد: تكلفة جديدة، شحنة بديلة من الفان، ورقم x2 ضخم ورا الكرتون",
+   "metaphor": "إيصال الطلب ينطبع مرتين: كل تكلفة تنعاد x2",
+   "opening": "إيصال ورقي ينطبع سطر سطر (اشتريت/دفعت/جهزت) فوق صورة كراتين معتمة",
+   "techniques": "receipt → pixel → card+counter → card+status(human) → outline x2 (photo cutout) → strip+duologo → full photo",
+   "palette": "dark photo+paper receipt, navy, purple, navy, paper, navy→dark duo, color photo",
+   "media": "صور 8",
+   "human": "سطر 4 (مندوب عند الفان يرسل البديل)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f32_v2",
+   "date": "2026-12-14",
+   "idea": "الكاميرا شغالة REC — إطار تصوير وفلاش على الطلب عند الباب، عدّاد مشاهدات في شاشة جوال، كرتون يحترق رمز للضرر، ومؤشر سمعة المتجر ينزل",
+   "metaphor": "الكاميرا شغالة REC: الطلب يتصوّر وينتشر بالمشاهدات وسمعة المتجر تنزل",
+   "opening": "إطار كاميرا REC بزوايا بيضاء وفلاش فوق صورة كرتون على ممر البيت",
+   "techniques": "full+REC+flash → card phone+counter(video) → torn+ring → card photo(human) → card+gauge → duologo+tag → full video+REC",
+   "palette": "color photo, purple, navy, gray photo, black, dark duo→lav, color footage",
+   "media": "صور 5 + فيديو 2",
+   "human": "سطر 4 (التاجر يجهّز الطلب: المشكلة ما عادت بينك وبينه)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f42_v2",
+   "date": "2026-12-14",
+   "idea": "تقرير الموظف — قائمة أعطال بعلامات ✗ حمراء على الكراتين، ثم عدّة العمل الحقيقية (شريط، كرتون) تطلع وحدة وحدة",
+   "metaphor": "تقرير أعطال الموظف بعلامات ✗ ثم عدّة عمل جاهزة",
+   "opening": "رف كراتين ينكشف ببلوكات بكسل على أسود",
+   "techniques": "pixel → checks ✗ (photo) → full photo(human) → card tape (photo) → strip → logo(object)+tag → full video",
+   "palette": "black, paper, gray photo, lav, navy, lav→purple, color footage",
+   "media": "صور 6 + فيديو 1",
+   "human": "سطر 3 (الموظف: لا تحمّله المسؤولية)",
+   "drawing_scene": null
+  },
+  {
+   "video": "f52_v2",
+   "date": "2026-12-14",
+   "idea": "سؤال للمشاهد — غرفة تخزين صغيرة بدائرة، الأرض مقابل الارتفاع بشاشة منقسمة، مؤشر ضغط يرتفع، وآخر شي كرت سؤال باختيارين يرجع القرار للمشاهد",
+   "metaphor": "سؤال للمشاهد: تتمدد ولا ترتفع؟ (الأرض مقابل الرفوف العالية)",
+   "opening": "صورة غرفة تخزين صغيرة بحافة ممزقة ودائرة مرسومة باليد على لافندر",
+   "techniques": "torn+ring → full video → split floor/height → sticker(human) → card+gauge → duologo+strip → card+quiz",
+   "palette": "lav, gray footage, black, purple, navy, dark duo→navy, lav",
+   "media": "صور 7 + فيديو 1",
+   "human": "سطر 4 (عامل بالمستودع: قوة الكرتون)",
+   "drawing_scene": null
   }
  ]
 }

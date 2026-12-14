@@ -142,6 +142,10 @@ def fit(idx, size, maxw, key=None):
     t = ' '.join(disp(i) for i in idx)
     while size > 70 and tw(t, size) * 1.04 + (0.35 * size if key in idx else 0) > maxw: size -= 4
     return size
+def fitr(idx, size, maxw):
+    t = ' '.join(disp(i) for i in idx)
+    while size > 40 and tw(t, size) * 1.05 > maxw: size -= 2
+    return size
 def nrows(idx, size, maxw):
     r = 1; cur = ''
     for i in idx:
@@ -610,7 +614,7 @@ def T_receipt(S, X, sid, t0, t1):
     rows = X['rows']; ry = 520; rows_h = ''
     for j, (wi, amt) in enumerate(rows):
         idx = wi if isinstance(wi, list) else [wi]
-        rows_h += (f'<div class="rrow" style="top:{ry+j*120}px">' + block(idx, 64, INK, 'right:40px;top:0;text-align:right;white-space:nowrap', S['key'])
+        rows_h += (f'<div class="rrow" style="top:{ry+j*120}px">' + block(idx, fitr(idx, 64, 470), INK, 'right:40px;top:0;text-align:right;white-space:nowrap', S['key'])
                    + f'<span class="ramt" id="ra{sid}_{j}">{amt}</span></div>')
     tot_y = ry + len(rows) * 120 + 30
     H_.append(f'<div class="scn" id="{sid}" style="background:#1a1a1a"><div class="fb"><img src="{full}" style="opacity:.45;left:0;top:0;width:1080px;height:1920px"></div>'
@@ -787,6 +791,32 @@ def T_press(S, X, sid, t0, t1):
         tl(f'tl.to("#pc{sid}",{{scaleY:.62,skewX:-6,duration:.3,ease:"power3.in",transformOrigin:"50% 100%"}},{tc:.3f});')
         tl(f'tl.to("#ckpc{sid}",{{strokeDashoffset:0,duration:.3}},{tc:.3f});')
         for j in range(len(wts)): tl(f'tl.to("#pw{sid}_{j}",{{y:{cw*0.9*0.38:.0f},rotation:{[-8,6,-12][j%3]},duration:.3,ease:"power3.in"}},{tc:.3f});')
+
+def T_stand(S, X, sid, t0, t1):
+    """تركيب صورتين حقيقيتين: رجل مقصوص واقف فوق كرتون مقصوص + عدّاد كيلو (اختبار التحمل)"""
+    bg = X.get('bg', 'lav')
+    bp, bst, (bw0, bh0) = person_cut(dict(X['box'], kind='object'), f'bx{sid}')
+    mp, mst, (mw0, mh0) = person_cut(dict(X['m'], human_only=True), f'mn{sid}')
+    bw = X.get('box_w', 500); bh = int(bh0 * bw / bw0); by = X.get('floor', 1540) - bh
+    mh = by - X.get('head_y', 560) + 30; mw = int(mw0 * mh / mh0)
+    cnt = ''
+    if X.get('count'):
+        c = X['count']; vals = [fmt(c['n0'] + (c['n1'] - c['n0']) * j / 11, c.get('unit', '')) for j in range(12)]
+        cnt = f'<div class="kgt" id="kg{sid}" style="left:{X.get("kg_x", 90)}px;top:{X.get("kg_y", by + 40)}px;right:auto"><small>{c.get("label","")}</small>' + steps_html(f'kn{sid}', vals, 'kgn', '') + '</div>'
+    H_.append(scn_open(sid, bg) +
+              f'<i class="floorln" style="top:{X.get("floor",1540)-4}px"></i>'
+              f'<img class="ab" id="bx{sid}" src="{bst}" style="left:{540-bw/2-16:.0f}px;top:{by-16}px;width:{bw+32}px;transform-origin:50% 100%">'
+              f'<img class="ab" id="mn{sid}" src="{mst}" style="left:{540-mw/2-16+X.get("dx",0):.0f}px;top:{by-mh+X.get("sink",18)}px;width:{mw+32}px">'
+              + cnt + texts(X, S['key'], 'top', bg) + '</div>')
+    show(f'#{sid}', t0, t1)
+    tl(f'tl.fromTo("#bx{sid}",{{y:80,opacity:0}},{{y:0,opacity:1,duration:.4,ease:"power3.out"}},{t0:.3f});')
+    ta = wt(X.get('at', S['key'])) - 0.15
+    tl(f'tl.fromTo("#mn{sid}",{{y:-900,opacity:1}},{{y:0,duration:.38,ease:"power2.in"}},{max(ta - 0.3, t0 + 0.1):.3f});')
+    tl(f'tl.fromTo("#bx{sid}",{{scaleY:.965}},{{scaleY:1,duration:.4,ease:"elastic.out(1,0.35)"}},{max(ta + 0.08, t0 + 0.48):.3f});')
+    if X.get('count'):
+        c = X['count']; tc = max(ta + 0.1, t0 + 0.5)
+        tl(f'tl.fromTo("#kg{sid}",{{scale:.4,opacity:0}},{{scale:1,opacity:1,duration:.25,ease:"back.out(2)"}},{tc:.3f});')
+        steps_tl(f'kn{sid}', 12, tc, min(c.get('dur', 1.0), t1 - tc - 0.2))
 
 TECH = {k[2:]: v for k, v in list(globals().items()) if k.startswith('T_')}
 
